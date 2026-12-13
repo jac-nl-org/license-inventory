@@ -57,9 +57,9 @@ This inventory covers **only images we build and own**. Upstream mirrors / re-pu
 | `platform-trino` | `latest` | 925 | 68 | [licenses/platform-trino.md](licenses/platform-trino.md) |
 | `platform-wekan` | `v13.13` | — | — | _blocked_ |
 
-## Blocked images (registry defect)
+## Blocked images (orphaned indexes)
 
-These images could not be scanned because the source registry (`jacloud.site`, docker/distribution 2.8.3) fails to serve some child manifests — a known content-negotiation bug (`platform-foundation/docs/infra/REGISTRY_CONTENT_NEGOTIATION_BUG.md`). They will become scannable after a re-push. The images themselves are unaffected; this is a registry-read defect only.
+These images could not be scanned because their **child (per-arch) manifests are missing from the source registry** — the top-level index serves, but every child manifest 404s on all Accept headers (the *orphaned-index* failure mode described in `platform-foundation/docs/infra/REGISTRY_CONTENT_NEGOTIATION_BUG.md`). They were pushed under an older registry version and need a **re-push from the local docker daemon** to restore their children. The images themselves are unaffected; this is a registry-state issue.
 
 - `dq-made-easy-ui:latest`
 - `maas-api:1.0.62`

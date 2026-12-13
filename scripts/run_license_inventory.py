@@ -161,14 +161,16 @@ def main():
                          f"[licenses/{image}.md](licenses/{image}.md) |")
     lines.append("")
     if blocked:
-        lines.append("## Blocked images (registry defect)")
+        lines.append("## Blocked images (orphaned indexes)")
         lines.append("")
-        lines.append("These images could not be scanned because the source registry "
-                     "(`jacloud.site`, docker/distribution 2.8.3) fails to serve some "
-                     "child manifests — a known content-negotiation bug "
-                     "(`platform-foundation/docs/infra/REGISTRY_CONTENT_NEGOTIATION_BUG.md`). "
-                     "They will become scannable after a re-push. The images themselves "
-                     "are unaffected; this is a registry-read defect only.")
+        lines.append("These images could not be scanned because their **child (per-arch) "
+                     "manifests are missing from the source registry** — the top-level "
+                     "index serves, but every child manifest 404s on all Accept headers "
+                     "(the *orphaned-index* failure mode described in "
+                     "`platform-foundation/docs/infra/REGISTRY_CONTENT_NEGOTIATION_BUG.md`). "
+                     "They were pushed under an older registry version and need a "
+                     "**re-push from the local docker daemon** to restore their children. "
+                     "The images themselves are unaffected; this is a registry-state issue.")
         lines.append("")
         for image, tag, status, _, _, err in blocked:
             lines.append(f"- `{image}:{tag}`")
