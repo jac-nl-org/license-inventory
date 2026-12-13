@@ -1,0 +1,5029 @@
+{
+  "schema": {
+    "version": "16.0.22",
+    "url": "https://raw.githubusercontent.com/anchore/syft/main/schema/json/schema-16.0.22.json"
+  },
+  "descriptor": {
+    "name": "syft",
+    "version": "1.21.0",
+    "configuration": {
+      "catalogers": {
+        "requested": {
+          "default": [
+            "image",
+            "file"
+          ]
+        },
+        "used": [
+          "alpm-db-cataloger",
+          "apk-db-cataloger",
+          "binary-classifier-cataloger",
+          "bitnami-cataloger",
+          "cargo-auditable-binary-cataloger",
+          "conan-info-cataloger",
+          "dotnet-packages-lock-cataloger",
+          "dotnet-portable-executable-cataloger",
+          "dpkg-db-cataloger",
+          "elf-binary-package-cataloger",
+          "file-content-cataloger",
+          "file-digest-cataloger",
+          "file-executable-cataloger",
+          "file-metadata-cataloger",
+          "go-module-binary-cataloger",
+          "graalvm-native-image-cataloger",
+          "java-archive-cataloger",
+          "java-jvm-cataloger",
+          "javascript-package-cataloger",
+          "linux-kernel-cataloger",
+          "lua-rock-cataloger",
+          "nix-store-cataloger",
+          "php-composer-installed-cataloger",
+          "php-pecl-serialized-cataloger",
+          "portage-cataloger",
+          "python-installed-package-cataloger",
+          "r-package-cataloger",
+          "rpm-db-cataloger",
+          "ruby-installed-gemspec-cataloger",
+          "wordpress-plugins-cataloger"
+        ]
+      },
+      "data-generation": {
+        "generate-cpes": true
+      },
+      "files": {
+        "content": {
+          "globs": null,
+          "skip-files-above-size": 0
+        },
+        "hashers": [
+          "sha-1",
+          "sha-256"
+        ],
+        "selection": "owned-by-package"
+      },
+      "licenses": {
+        "coverage": 75,
+        "include-unknown-license-content": false
+      },
+      "packages": {
+        "binary": [
+          "python-binary",
+          "python-binary-lib",
+          "pypy-binary-lib",
+          "go-binary",
+          "julia-binary",
+          "helm",
+          "redis-binary",
+          "java-binary-openjdk",
+          "java-binary-ibm",
+          "java-binary-oracle",
+          "java-binary-graalvm",
+          "java-binary-jdk",
+          "nodejs-binary",
+          "go-binary-hint",
+          "busybox-binary",
+          "util-linux-binary",
+          "haproxy-binary",
+          "perl-binary",
+          "php-cli-binary",
+          "php-fpm-binary",
+          "php-apache-binary",
+          "php-composer-binary",
+          "httpd-binary",
+          "memcached-binary",
+          "traefik-binary",
+          "arangodb-binary",
+          "postgresql-binary",
+          "mysql-binary",
+          "mysql-binary",
+          "mysql-binary",
+          "xtrabackup-binary",
+          "mariadb-binary",
+          "rust-standard-library-linux",
+          "rust-standard-library-macos",
+          "ruby-binary",
+          "erlang-binary",
+          "erlang-alpine-binary",
+          "erlang-library",
+          "swipl-binary",
+          "dart-binary",
+          "haskell-ghc-binary",
+          "haskell-cabal-binary",
+          "haskell-stack-binary",
+          "consul-binary",
+          "nginx-binary",
+          "bash-binary",
+          "openssl-binary",
+          "gcc-binary",
+          "fluent-bit-binary",
+          "wordpress-cli-binary",
+          "curl-binary",
+          "lighttpd-binary",
+          "proftpd-binary",
+          "zstd-binary",
+          "xz-binary",
+          "gzip-binary",
+          "sqlcipher-binary",
+          "jq-binary"
+        ],
+        "dotnet": {
+          "enable-certificate-validation": false
+        },
+        "golang": {
+          "local-mod-cache-dir": "/home/moody/go/pkg/mod",
+          "local-vendor-dir": "",
+          "main-module-version": {
+            "from-build-settings": true,
+            "from-contents": true,
+            "from-ld-flags": true
+          },
+          "proxies": [
+            "https://proxy.golang.org",
+            "direct"
+          ],
+          "search-local-mod-cache-licenses": false,
+          "search-local-vendor-licenses": false,
+          "search-remote-licenses": false
+        },
+        "java-archive": {
+          "include-indexed-archives": true,
+          "include-unindexed-archives": false,
+          "maven-base-url": "https://repo1.maven.org/maven2",
+          "maven-localrepository-dir": "/home/moody/.m2/repository",
+          "max-parent-recursive-depth": 0,
+          "resolve-transitive-dependencies": false,
+          "use-maven-localrepository": false,
+          "use-network": false
+        },
+        "javascript": {
+          "include-dev-dependencies": false,
+          "npm-base-url": "https://registry.npmjs.org",
+          "search-remote-licenses": false
+        },
+        "linux-kernel": {
+          "catalog-modules": true
+        },
+        "python": {
+          "guess-unpinned-requirements": false
+        }
+      },
+      "relationships": {
+        "exclude-binary-packages-with-file-ownership-overlap": true,
+        "package-file-ownership": true,
+        "package-file-ownership-overlap": true
+      },
+      "search": {
+        "scope": "squashed"
+      }
+    }
+  },
+  "distro": {
+    "prettyName": "Alpine Linux v3.21",
+    "name": "Alpine Linux",
+    "id": "alpine",
+    "versionID": "3.21.3",
+    "homeURL": "https://alpinelinux.org/",
+    "bugReportURL": "https://gitlab.alpinelinux.org/alpine/aports/-/issues"
+  },
+  "source": {
+    "id": "6dd3ed57b2321d1433d93bafde15696460fe6b501dce844a13ca773f18d0853e",
+    "name": "/tmp/lic-platform-kafka-latest.tar",
+    "version": "sha256:6dd3ed57b2321d1433d93bafde15696460fe6b501dce844a13ca773f18d0853e",
+    "type": "image",
+    "metadata": {
+      "userInput": "/tmp/lic-platform-kafka-latest.tar",
+      "imageID": "sha256:59ca46bb8b936eacaeb83ac8b802badf644183505c8f25471eace2a58677b576",
+      "manifestDigest": "sha256:6dd3ed57b2321d1433d93bafde15696460fe6b501dce844a13ca773f18d0853e",
+      "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+      "tags": [
+        "docker/jacbeekers/platform-kafka:latest"
+      ],
+      "imageSize": 404900282,
+      "layers": [
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:a16e98724c05975ee8c40d8fe389c3481373d34ab20a1cf52ea2accc43f71f4c",
+          "size": 8169625
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:9999fd092d9b50bc5faebe3ed5e1042a4cf10239a8df80f1cc2f3ecfa13f46ba",
+          "size": 35662746
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:31eba4e4f15a5b75dc0f408fcce50f0b16ddbf69538e22064e32588c1e915278",
+          "size": 161288674
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:9a0c553b0e529a53915b20b7d01a5a0397ac2148c7c289b614ed8a0db67a1cf3",
+          "size": 0
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:6fc84a04b515d35610b1d2e54171d528f259af0ed853beb11a41efbb49bbb223",
+          "size": 5307
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+          "size": 136844613
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:f359f7fa70767b7efe90ea588d4e7e91021dd869f1e19965e53ec787f9bb71d4",
+          "size": 47382528
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:772aae108ffbb99dcd226851cd34078bb2ea9d8cf1a16cb2b9dcec85494beea8",
+          "size": 15400960
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:4f23382a8766de6ba4f63df61f30ad927d7de2daaf1373d12e3291eb520095aa",
+          "size": 7925
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:94fefa56d81943f9f080b848f929b96b58eea72e2dcc82c40bee992102d54a08",
+          "size": 3265
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+          "size": 133066
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:ad6386fe305e910c2f97daeabf906b4abccd4b9b939977cbd99061157310a1fd",
+          "size": 0
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:9c6ceb211ebc3f008def81c2d052e473e2adf56020f6919b10391e7fdb664b31",
+          "size": 1573
+        }
+      ],
+      "manifest": "eyJzY2hlbWFWZXJzaW9uIjoyLCJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmRpc3RyaWJ1dGlvbi5tYW5pZmVzdC52Mitqc29uIiwiY29uZmlnIjp7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuY29udGFpbmVyLmltYWdlLnYxK2pzb24iLCJzaXplIjo5NTQ2LCJkaWdlc3QiOiJzaGEyNTY6NTljYTQ2YmI4YjkzNmVhY2FlYjgzYWM4YjgwMmJhZGY2NDQxODM1MDVjOGYyNTQ3MWVhY2UyYTU4Njc3YjU3NiJ9LCJsYXllcnMiOlt7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjozOTkzMDI5LCJkaWdlc3QiOiJzaGEyNTY6YTE2ZTk4NzI0YzA1OTc1ZWU4YzQwZDhmZTM4OWMzNDgxMzczZDM0YWIyMGExY2Y1MmVhMmFjY2M0M2Y3MWY0YyJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjE2MTM4NjQyLCJkaWdlc3QiOiJzaGEyNTY6OTk5OWZkMDkyZDliNTBiYzVmYWViZTNlZDVlMTA0MmE0Y2YxMDIzOWE4ZGY4MGYxY2MyZjNlY2ZhMTNmNDZiYSJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjUyMTE5MDg2LCJkaWdlc3QiOiJzaGEyNTY6MzFlYmE0ZTRmMTVhNWI3NWRjMGY0MDhmY2NlNTBmMGIxNmRkYmY2OTUzOGUyMjA2NGUzMjU4OGMxZTkxNTI3OCJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjEyOCwiZGlnZXN0Ijoic2hhMjU2OjlhMGM1NTNiMGU1MjlhNTM5MTViMjBiN2QwMWE1YTAzOTdhYzIxNDhjN2MyODliNjE0ZWQ4YTBkYjY3YTFjZjMifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoyMjgwLCJkaWdlc3QiOiJzaGEyNTY6NmZjODRhMDRiNTE1ZDM1NjEwYjFkMmU1NDE3MWQ1MjhmMjU5YWYwZWQ4NTNiZWIxMWE0MWVmYmI0OWJiYjIyMyJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjEyNjU4MDgyNSwiZGlnZXN0Ijoic2hhMjU2OmYxMjgzN2IzZGNhMTM3OWYyODZlYzcyOTNlNGM1MDQ4NDYwYzkzMGU4MGUxMGE5M2NlNmYxYTg2OWI3YzFjNmIifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxMzAxNDc5NCwiZGlnZXN0Ijoic2hhMjU2OmYzNTlmN2ZhNzA3NjdiN2VmZTkwZWE1ODhkNGU3ZTkxMDIxZGQ4NjlmMWUxOTk2NWU1M2VjNzg3ZjliYjcxZDQifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjo0MjAxNDYwLCJkaWdlc3QiOiJzaGEyNTY6NzcyYWFlMTA4ZmZiYjk5ZGNkMjI2ODUxY2QzNDA3OGJiMmVhOWQ4Y2YxYTE2Y2IyYjlkY2VjODU0OTRiZWVhOCJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjIyODIsImRpZ2VzdCI6InNoYTI1Njo0ZjIzMzgyYTg3NjZkZTZiYTRmNjNkZjYxZjMwYWQ5MjdkN2RlMmRhYWYxMzczZDEyZTMyOTFlYjUyMDA5NWFhIn0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6MTU3MiwiZGlnZXN0Ijoic2hhMjU2Ojk0ZmVmYTU2ZDgxOTQzZjlmMDgwYjg0OGY5MjliOTZiNThlZWE3MmUyZGNjODJjNDBiZWU5OTIxMDJkNTRhMDgifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjo0ODMxMywiZGlnZXN0Ijoic2hhMjU2OmY0NWUxNzUwYjRkZGRjMDJiNmQ1YzM2NjViMzgwNTZjYTFlMmYwNGUzZTA4YjEwMGQ3MjNlMzlmZGQ1MTM3ZGUifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxNDMsImRpZ2VzdCI6InNoYTI1NjphZDYzODZmZTMwNWU5MTBjMmY5N2RhZWFiZjkwNmI0YWJjY2Q0YjliOTM5OTc3Y2JkOTkwNjExNTczMTBhMWZkIn0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6NzU2LCJkaWdlc3QiOiJzaGEyNTY6OWM2Y2ViMjExZWJjM2YwMDhkZWY4MWMyZDA1MmU0NzNlMmFkZjU2MDIwZjY5MTliMTAzOTFlN2ZkYjY2NGIzMSJ9XX0=",
+      "config": "eyJhcmNoaXRlY3R1cmUiOiAiYXJtNjQiLCAiY29uZmlnIjogeyJVc2VyIjogImFwcHVzZXIiLCAiRXhwb3NlZFBvcnRzIjogeyI5MDkyL3RjcCI6IHt9fSwgIkVudiI6IFsiUEFUSD0vb3B0L2phdmEvb3Blbmpkay9iaW46L3Vzci9sb2NhbC9zYmluOi91c3IvbG9jYWwvYmluOi91c3Ivc2JpbjovdXNyL2Jpbjovc2JpbjovYmluIiwgIkpBVkFfSE9NRT0vb3B0L2phdmEvb3BlbmpkayIsICJMQU5HPWVuX1VTLlVURi04IiwgIkxBTkdVQUdFPWVuX1VTOmVuIiwgIkxDX0FMTD1lbl9VUy5VVEYtOCIsICJKQVZBX1ZFUlNJT049amRrLTIxLjAuNys2Il0sICJFbnRyeXBvaW50IjogWyIvX19jYWNlcnRfZW50cnlwb2ludC5zaCJdLCAiQ21kIjogWyIvZXRjL2thZmthL2RvY2tlci9ydW4iXSwgIlZvbHVtZXMiOiB7Ii9ldGMva2Fma2Evc2VjcmV0cyI6IHt9LCAiL21udC9zaGFyZWQvY29uZmlnIjoge30sICIvdmFyL2xpYi9rYWZrYS9kYXRhIjoge319LCAiV29ya2luZ0RpciI6ICIvIiwgIkxhYmVscyI6IHsiZGV2LmphY3Rvb2xzLmJ1aWxkLWNvbnRleHQiOiAiNmI4ODY4MyIsICJtYWludGFpbmVyIjogIkFwYWNoZSBLYWZrYSIsICJvcmcubGFiZWwtc2NoZW1hLmJ1aWxkLWRhdGUiOiAiMjAyNS0wNS0xMiIsICJvcmcubGFiZWwtc2NoZW1hLmRlc2NyaXB0aW9uIjogIkFwYWNoZSBLYWZrYSIsICJvcmcubGFiZWwtc2NoZW1hLm5hbWUiOiAia2Fma2EiLCAib3JnLmxhYmVsLXNjaGVtYS52Y3MtdXJsIjogImh0dHBzOi8vZ2l0aHViLmNvbS9hcGFjaGUva2Fma2EifSwgIkFyZ3NFc2NhcGVkIjogdHJ1ZX0sICJjcmVhdGVkIjogIjIwMjYtMTItMDJUMjI6NTg6MTYuMTA2MzM3ODc5WiIsICJoaXN0b3J5IjogW3siY3JlYXRlZCI6ICIyMDI1LTAyLTE0VDAzOjI4OjM2WiIsICJjcmVhdGVkX2J5IjogIkFERCBhbHBpbmUtbWluaXJvb3Rmcy0zLjIxLjMtYWFyY2g2NC50YXIuZ3ogLyAjIGJ1aWxka2l0IiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LCB7ImNyZWF0ZWQiOiAiMjAyNS0wMi0xNFQwMzoyODozNloiLCAiY3JlYXRlZF9ieSI6ICJDTUQgW1wiL2Jpbi9zaFwiXSIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCAiZW1wdHlfbGF5ZXIiOiB0cnVlfSwgeyJjcmVhdGVkIjogIjIwMjUtMDQtMjNUMTQ6NDg6MDVaIiwgImNyZWF0ZWRfYnkiOiAiRU5WIEpBVkFfSE9NRT0vb3B0L2phdmEvb3BlbmpkayIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCAiZW1wdHlfbGF5ZXIiOiB0cnVlfSwgeyJjcmVhdGVkIjogIjIwMjUtMDQtMjNUMTQ6NDg6MDVaIiwgImNyZWF0ZWRfYnkiOiAiRU5WIFBBVEg9L29wdC9qYXZhL29wZW5qZGsvYmluOi91c3IvbG9jYWwvc2JpbjovdXNyL2xvY2FsL2JpbjovdXNyL3NiaW46L3Vzci9iaW46L3NiaW46L2JpbiIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCAiZW1wdHlfbGF5ZXIiOiB0cnVlfSwgeyJjcmVhdGVkIjogIjIwMjUtMDQtMjNUMTQ6NDg6MDVaIiwgImNyZWF0ZWRfYnkiOiAiRU5WIExBTkc9ZW5fVVMuVVRGLTggTEFOR1VBR0U9ZW5fVVM6ZW4gTENfQUxMPWVuX1VTLlVURi04IiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsICJlbXB0eV9sYXllciI6IHRydWV9LCB7ImNyZWF0ZWQiOiAiMjAyNS0wNC0yM1QxNDo0ODowNVoiLCAiY3JlYXRlZF9ieSI6ICJSVU4gL2Jpbi9zaCAtYyBzZXQgLWV1eDsgICAgIGFwayBhZGQgLS1uby1jYWNoZSAgICAgICAgIGZvbnRjb25maWcgdHRmLWRlamF2dSAgICAgICAgIGdudXBnICAgICAgICAgY2EtY2VydGlmaWNhdGVzIHAxMS1raXQtdHJ1c3QgICAgICAgICBtdXNsLWxvY2FsZXMgbXVzbC1sb2NhbGVzLWxhbmcgICAgICAgICB0emRhdGEgICAgICAgICBjb3JldXRpbHMgICAgICAgICBvcGVuc3NsICAgICA7ICAgICBybSAtcmYgL3Zhci9jYWNoZS9hcGsvKiAjIGJ1aWxka2l0IiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LCB7ImNyZWF0ZWQiOiAiMjAyNS0wNC0yM1QxNDo0ODowNVoiLCAiY3JlYXRlZF9ieSI6ICJFTlYgSkFWQV9WRVJTSU9OPWpkay0yMS4wLjcrNiIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCAiZW1wdHlfbGF5ZXIiOiB0cnVlfSwgeyJjcmVhdGVkIjogIjIwMjUtMDQtMjNUMTQ6NDg6MDVaIiwgImNyZWF0ZWRfYnkiOiAiUlVOIC9iaW4vc2ggLWMgc2V0IC1ldXg7ICAgICBBUkNIPVwiJChhcGsgLS1wcmludC1hcmNoKVwiOyAgICAgY2FzZSBcIiR7QVJDSH1cIiBpbiAgICAgICAgYWFyY2g2NCkgICAgICAgICAgRVNVTT0nNTM4Nzc1NzZkM2E5ZGNiZjIwMjQ3ODkyMDhhYTVmMDQ1Y2M2NWE1NjQ1YjA3ZDY3MTI0YjA5YzJhODRmNGUxYSc7ICAgICAgICAgIEJJTkFSWV9VUkw9J2h0dHBzOi8vZ2l0aHViLmNvbS9hZG9wdGl1bS90ZW11cmluMjEtYmluYXJpZXMvcmVsZWFzZXMvZG93bmxvYWQvamRrLTIxLjAuNyUyQjYvT3BlbkpESzIxVS1qcmVfYWFyY2g2NF9hbHBpbmUtbGludXhfaG90c3BvdF8yMS4wLjdfNi50YXIuZ3onOyAgICAgICAgICA7OyAgICAgICAgeDg2XzY0KSAgICAgICAgICBFU1VNPSdmMjUyZTEzNjgzYjM4MWY5ZjNiZmE0OTQ4YzgyN2ViZDgwYjhlNWJkNDQ0YTFmOTlkZTAyYzU2ZDc2YzdhZDRjJzsgICAgICAgICAgQklOQVJZX1VSTD0naHR0cHM6Ly9naXRodWIuY29tL2Fkb3B0aXVtL3RlbXVyaW4yMS1iaW5hcmllcy9yZWxlYXNlcy9kb3dubG9hZC9qZGstMjEuMC43JTJCNi9PcGVuSkRLMjFVLWpyZV94NjRfYWxwaW5lLWxpbnV4X2hvdHNwb3RfMjEuMC43XzYudGFyLmd6JzsgICAgICAgICAgOzsgICAgICAgICopICAgICAgICAgIGVjaG8gXCJVbnN1cHBvcnRlZCBhcmNoOiAke0FSQ0h9XCI7ICAgICAgICAgIGV4aXQgMTsgICAgICAgICAgOzsgICAgIGVzYWM7ICAgICB3Z2V0IC1PIC90bXAvb3Blbmpkay50YXIuZ3ogJHtCSU5BUllfVVJMfTsgICAgIHdnZXQgLU8gL3RtcC9vcGVuamRrLnRhci5nei5zaWcgJHtCSU5BUllfVVJMfS5zaWc7ICAgICBleHBvcnQgR05VUEdIT01FPVwiJChta3RlbXAgLWQpXCI7ICAgICBncGcgLS1iYXRjaCAtLWtleXNlcnZlciBrZXlzZXJ2ZXIudWJ1bnR1LmNvbSAtLXJlY3Yta2V5cyAzQjA0RDc1M0M5MDUwRDlBNUQzNDNGMzk4NDNDNDhBNTY1RjhGMDRCOyAgICAgZ3BnIC0tYmF0Y2ggLS12ZXJpZnkgL3RtcC9vcGVuamRrLnRhci5nei5zaWcgL3RtcC9vcGVuamRrLnRhci5nejsgICAgIHJtIC1yZiBcIiR7R05VUEdIT01FfVwiIC90bXAvb3Blbmpkay50YXIuZ3ouc2lnOyAgICAgZWNobyBcIiR7RVNVTX0gKi90bXAvb3Blbmpkay50YXIuZ3pcIiB8IHNoYTI1NnN1bSAtYyAtOyAgICAgbWtkaXIgLXAgXCIkSkFWQV9IT01FXCI7ICAgICB0YXIgLS1leHRyYWN0ICAgICAgICAgLS1maWxlIC90bXAvb3Blbmpkay50YXIuZ3ogICAgICAgICAtLWRpcmVjdG9yeSBcIiRKQVZBX0hPTUVcIiAgICAgICAgIC0tc3RyaXAtY29tcG9uZW50cyAxICAgICAgICAgLS1uby1zYW1lLW93bmVyICAgICA7ICAgICBybSAtZiAvdG1wL29wZW5qZGsudGFyLmd6OyAjIGJ1aWxka2l0IiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LCB7ImNyZWF0ZWQiOiAiMjAyNS0wNC0yM1QxNDo0ODowNVoiLCAiY3JlYXRlZF9ieSI6ICJSVU4gL2Jpbi9zaCAtYyBzZXQgLWV1eDsgICAgIGVjaG8gXCJWZXJpZnlpbmcgaW5zdGFsbCAuLi5cIjsgICAgIGVjaG8gXCJqYXZhIC0tdmVyc2lvblwiOyBqYXZhIC0tdmVyc2lvbjsgICAgIGVjaG8gXCJDb21wbGV0ZS5cIiAjIGJ1aWxka2l0IiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LCB7ImNyZWF0ZWQiOiAiMjAyNS0wNC0yM1QxNDo0ODowNVoiLCAiY3JlYXRlZF9ieSI6ICJDT1BZIC0tY2htb2Q9NzU1IGVudHJ5cG9pbnQuc2ggL19fY2FjZXJ0X2VudHJ5cG9pbnQuc2ggIyBidWlsZGtpdCIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSwgeyJjcmVhdGVkIjogIjIwMjUtMDQtMjNUMTQ6NDg6MDVaIiwgImNyZWF0ZWRfYnkiOiAiRU5UUllQT0lOVCBbXCIvX19jYWNlcnRfZW50cnlwb2ludC5zaFwiXSIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCAiZW1wdHlfbGF5ZXIiOiB0cnVlfSwgeyJjcmVhdGVkIjogIjIwMjUtMDUtMTJUMDY6NDA6MDQuMzI5NTk5OTQ2WiIsICJjcmVhdGVkX2J5IjogIkVYUE9TRSBtYXBbOTA5Mi90Y3A6e31dIiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsICJlbXB0eV9sYXllciI6IHRydWV9LCB7ImNyZWF0ZWQiOiAiMjAyNS0wNS0xMlQwNjo0MDowNC4zMjk1OTk5NDZaIiwgImNyZWF0ZWRfYnkiOiAiVVNFUiByb290IiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsICJlbXB0eV9sYXllciI6IHRydWV9LCB7ImNyZWF0ZWQiOiAiMjAyNS0wNS0xMlQwNjo0MDowNC4zMjk1OTk5NDZaIiwgImNyZWF0ZWRfYnkiOiAiQVJHIGthZmthX3VybD1odHRwczovL2Rpc3QuYXBhY2hlLm9yZy9yZXBvcy9kaXN0L2Rldi9rYWZrYS8zLjkuMS1yYzIva2Fma2FfMi4xMy0zLjkuMS50Z3oiLCAiY29tbWVudCI6ICJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwgImVtcHR5X2xheWVyIjogdHJ1ZX0sIHsiY3JlYXRlZCI6ICIyMDI1LTA1LTEyVDA2OjQwOjA0LjMyOTU5OTk0NloiLCAiY3JlYXRlZF9ieSI6ICJBUkcgYnVpbGRfZGF0ZT0yMDI1LTA1LTEyIiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsICJlbXB0eV9sYXllciI6IHRydWV9LCB7ImNyZWF0ZWQiOiAiMjAyNS0wNS0xMlQwNjo0MDowNC4zMjk1OTk5NDZaIiwgImNyZWF0ZWRfYnkiOiAiTEFCRUwgb3JnLmxhYmVsLXNjaGVtYS5uYW1lPWthZmthIG9yZy5sYWJlbC1zY2hlbWEuZGVzY3JpcHRpb249QXBhY2hlIEthZmthIG9yZy5sYWJlbC1zY2hlbWEuYnVpbGQtZGF0ZT0yMDI1LTA1LTEyIG9yZy5sYWJlbC1zY2hlbWEudmNzLXVybD1odHRwczovL2dpdGh1Yi5jb20vYXBhY2hlL2thZmthIG1haW50YWluZXI9QXBhY2hlIEthZmthIiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsICJlbXB0eV9sYXllciI6IHRydWV9LCB7ImNyZWF0ZWQiOiAiMjAyNS0wNS0xMlQwNjo0MDowNC4zMjk1OTk5NDZaIiwgImNyZWF0ZWRfYnkiOiAiUlVOIHwyIGthZmthX3VybD1odHRwczovL2Rpc3QuYXBhY2hlLm9yZy9yZXBvcy9kaXN0L2Rldi9rYWZrYS8zLjkuMS1yYzIva2Fma2FfMi4xMy0zLjkuMS50Z3ogYnVpbGRfZGF0ZT0yMDI1LTA1LTEyIC9iaW4vc2ggLWMgc2V0IC1ldXggOyAgICAgYXBrIHVwZGF0ZSA7ICAgICBhcGsgdXBncmFkZSA7ICAgICBhcGsgYWRkIC0tbm8tY2FjaGUgd2dldCBnY29tcGF0IGdwZyBncGctYWdlbnQgcHJvY3BzIGJhc2g7ICAgICBta2RpciBvcHQva2Fma2E7ICAgICB3Z2V0IC1udiAtTyBrYWZrYS50Z3ogXCIka2Fma2FfdXJsXCI7ICAgICB3Z2V0IC1udiAtTyBrYWZrYS50Z3ouYXNjIFwiJGthZmthX3VybC5hc2NcIjsgICAgIHRhciB4Znoga2Fma2EudGd6IC1DIC9vcHQva2Fma2EgLS1zdHJpcC1jb21wb25lbnRzIDE7ICAgICB3Z2V0IC1udiAtTyBLRVlTIGh0dHBzOi8vZG93bmxvYWRzLmFwYWNoZS5vcmcva2Fma2EvS0VZUzsgICAgIGdwZyAtLWltcG9ydCBLRVlTOyAgICAgZ3BnIC0tYmF0Y2ggLS12ZXJpZnkga2Fma2EudGd6LmFzYyBrYWZrYS50Z3o7ICAgICBta2RpciAtcCAvdmFyL2xpYi9rYWZrYS9kYXRhIC9ldGMva2Fma2Evc2VjcmV0czsgICAgIG1rZGlyIC1wIC9ldGMva2Fma2EvZG9ja2VyIC91c3IvbG9ncyAvbW50L3NoYXJlZC9jb25maWc7ICAgICBhZGR1c2VyIC1oIC9ob21lL2FwcHVzZXIgLUQgLS1zaGVsbCAvYmluL2Jhc2ggYXBwdXNlcjsgICAgIGNob3duIGFwcHVzZXI6YXBwdXNlciAtUiAvdXNyL2xvZ3MgL29wdC9rYWZrYSAvbW50L3NoYXJlZC9jb25maWc7ICAgICBjaG93biBhcHB1c2VyOnJvb3QgLVIgL3Zhci9saWIva2Fma2EgL2V0Yy9rYWZrYS9zZWNyZXRzIC9ldGMva2Fma2E7ICAgICBjaG1vZCAtUiB1Zyt3IC9ldGMva2Fma2EgL3Zhci9saWIva2Fma2EgL2V0Yy9rYWZrYS9zZWNyZXRzOyAgICAgY3AgL29wdC9rYWZrYS9jb25maWcvbG9nNGoucHJvcGVydGllcyAvZXRjL2thZmthL2RvY2tlci9sb2c0ai5wcm9wZXJ0aWVzOyAgICAgY3AgL29wdC9rYWZrYS9jb25maWcvdG9vbHMtbG9nNGoucHJvcGVydGllcyAvZXRjL2thZmthL2RvY2tlci90b29scy1sb2c0ai5wcm9wZXJ0aWVzOyAgICAgY3AgL29wdC9rYWZrYS9jb25maWcva3JhZnQvc2VydmVyLnByb3BlcnRpZXMgL2V0Yy9rYWZrYS9kb2NrZXIvc2VydmVyLnByb3BlcnRpZXM7ICAgICBybSBrYWZrYS50Z3oga2Fma2EudGd6LmFzYyBLRVlTOyAgICAgYXBrIGRlbCB3Z2V0IGdwZyBncGctYWdlbnQ7ICAgICBhcGsgY2FjaGUgY2xlYW47ICMgYnVpbGRraXQiLCAiY29tbWVudCI6ICJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0sIHsiY3JlYXRlZCI6ICIyMDI1LTA1LTEyVDA2OjQyOjE0LjY3MjEzNDQ1N1oiLCAiY3JlYXRlZF9ieSI6ICJDT1BZIGthZmthLmpzYSAvb3B0L2thZmthL2thZmthLmpzYSAjIGJ1aWxka2l0IiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LCB7ImNyZWF0ZWQiOiAiMjAyNS0wNS0xMlQwNjo0MjoxNC43MTE3NzU3OTlaIiwgImNyZWF0ZWRfYnkiOiAiQ09QWSBzdG9yYWdlLmpzYSAvb3B0L2thZmthL3N0b3JhZ2UuanNhICMgYnVpbGRraXQiLCAiY29tbWVudCI6ICJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0sIHsiY3JlYXRlZCI6ICIyMDI1LTA1LTEyVDA2OjQyOjE0LjcyOTA2ODA2N1oiLCAiY3JlYXRlZF9ieSI6ICJDT1BZIC0tY2hvd249YXBwdXNlcjphcHB1c2VyIHJlc291cmNlcy9jb21tb24tc2NyaXB0cyAvZXRjL2thZmthL2RvY2tlciAjIGJ1aWxka2l0IiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LCB7ImNyZWF0ZWQiOiAiMjAyNS0wNS0xMlQwNjo0MjoxNC43NDMyMTcwNjVaIiwgImNyZWF0ZWRfYnkiOiAiQ09QWSAtLWNob3duPWFwcHVzZXI6YXBwdXNlciBsYXVuY2ggL2V0Yy9rYWZrYS9kb2NrZXIvbGF1bmNoICMgYnVpbGRraXQiLCAiY29tbWVudCI6ICJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0sIHsiY3JlYXRlZCI6ICIyMDI1LTA1LTEyVDA2OjQyOjE0Ljc0MzIxNzA2NVoiLCAiY3JlYXRlZF9ieSI6ICJVU0VSIGFwcHVzZXIiLCAiY29tbWVudCI6ICJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwgImVtcHR5X2xheWVyIjogdHJ1ZX0sIHsiY3JlYXRlZCI6ICIyMDI1LTA1LTEyVDA2OjQyOjE0Ljc0MzIxNzA2NVoiLCAiY3JlYXRlZF9ieSI6ICJWT0xVTUUgWy9ldGMva2Fma2Evc2VjcmV0cyAvdmFyL2xpYi9rYWZrYS9kYXRhIC9tbnQvc2hhcmVkL2NvbmZpZ10iLCAiY29tbWVudCI6ICJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwgImVtcHR5X2xheWVyIjogdHJ1ZX0sIHsiY3JlYXRlZCI6ICIyMDI1LTA1LTEyVDA2OjQyOjE0Ljc0MzIxNzA2NVoiLCAiY3JlYXRlZF9ieSI6ICJDTUQgW1wiL2V0Yy9rYWZrYS9kb2NrZXIvcnVuXCJdIiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsICJlbXB0eV9sYXllciI6IHRydWV9LCB7ImNyZWF0ZWQiOiAiMjAyNi0xMi0wMlQyMjo1ODoxNi4wMDcyNTMwODdaIiwgImNyZWF0ZWRfYnkiOiAiVVNFUiByb290IiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsICJlbXB0eV9sYXllciI6IHRydWV9LCB7ImNyZWF0ZWQiOiAiMjAyNi0xMi0wMlQyMjo1ODoxNi4wMDcyNTMwODdaIiwgImNyZWF0ZWRfYnkiOiAiUlVOIC9iaW4vc2ggLWMgYXBrIGFkZCAtLW5vLWNhY2hlIG9wZW5zc2wgIyBidWlsZGtpdCIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSwgeyJjcmVhdGVkIjogIjIwMjYtMTItMDJUMjI6NTg6MTYuMDA3MjUzMDg3WiIsICJjcmVhdGVkX2J5IjogIlVTRVIgcm9vdCIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCAiZW1wdHlfbGF5ZXIiOiB0cnVlfSwgeyJjcmVhdGVkIjogIjIwMjYtMTItMDJUMjI6NTg6MTYuMDkyNDg2Nzk1WiIsICJjcmVhdGVkX2J5IjogIlJVTiAvYmluL3NoIC1jIG1rZGlyIC1wIC9vcHQvcGxhdGZvcm0ta2Fma2Evc2NyaXB0cyAjIGJ1aWxka2l0IiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LCB7ImNyZWF0ZWQiOiAiMjAyNi0xMi0wMlQyMjo1ODoxNi4xMDYzMzc4NzlaIiwgImNyZWF0ZWRfYnkiOiAiQ09QWSAtLWNobW9kPTA3NTUgc3RhcnQta2Fma2Euc2ggL29wdC9wbGF0Zm9ybS1rYWZrYS9zY3JpcHRzL3N0YXJ0LWthZmthLnNoICMgYnVpbGRraXQiLCAiY29tbWVudCI6ICJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0sIHsiY3JlYXRlZCI6ICIyMDI2LTEyLTAyVDIyOjU4OjE2LjEwNjMzNzg3OVoiLCAiY3JlYXRlZF9ieSI6ICJVU0VSIGFwcHVzZXIiLCAiY29tbWVudCI6ICJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwgImVtcHR5X2xheWVyIjogdHJ1ZX1dLCAib3MiOiAibGludXgiLCAicm9vdGZzIjogeyJ0eXBlIjogImxheWVycyIsICJkaWZmX2lkcyI6IFsic2hhMjU2OmExNmU5ODcyNGMwNTk3NWVlOGM0MGQ4ZmUzODljMzQ4MTM3M2QzNGFiMjBhMWNmNTJlYTJhY2NjNDNmNzFmNGMiLCAic2hhMjU2Ojk5OTlmZDA5MmQ5YjUwYmM1ZmFlYmUzZWQ1ZTEwNDJhNGNmMTAyMzlhOGRmODBmMWNjMmYzZWNmYTEzZjQ2YmEiLCAic2hhMjU2OjMxZWJhNGU0ZjE1YTViNzVkYzBmNDA4ZmNjZTUwZjBiMTZkZGJmNjk1MzhlMjIwNjRlMzI1ODhjMWU5MTUyNzgiLCAic2hhMjU2OjlhMGM1NTNiMGU1MjlhNTM5MTViMjBiN2QwMWE1YTAzOTdhYzIxNDhjN2MyODliNjE0ZWQ4YTBkYjY3YTFjZjMiLCAic2hhMjU2OjZmYzg0YTA0YjUxNWQzNTYxMGIxZDJlNTQxNzFkNTI4ZjI1OWFmMGVkODUzYmViMTFhNDFlZmJiNDliYmIyMjMiLCAic2hhMjU2OmYxMjgzN2IzZGNhMTM3OWYyODZlYzcyOTNlNGM1MDQ4NDYwYzkzMGU4MGUxMGE5M2NlNmYxYTg2OWI3YzFjNmIiLCAic2hhMjU2OmYzNTlmN2ZhNzA3NjdiN2VmZTkwZWE1ODhkNGU3ZTkxMDIxZGQ4NjlmMWUxOTk2NWU1M2VjNzg3ZjliYjcxZDQiLCAic2hhMjU2Ojc3MmFhZTEwOGZmYmI5OWRjZDIyNjg1MWNkMzQwNzhiYjJlYTlkOGNmMWExNmNiMmI5ZGNlYzg1NDk0YmVlYTgiLCAic2hhMjU2OjRmMjMzODJhODc2NmRlNmJhNGY2M2RmNjFmMzBhZDkyN2Q3ZGUyZGFhZjEzNzNkMTJlMzI5MWViNTIwMDk1YWEiLCAic2hhMjU2Ojk0ZmVmYTU2ZDgxOTQzZjlmMDgwYjg0OGY5MjliOTZiNThlZWE3MmUyZGNjODJjNDBiZWU5OTIxMDJkNTRhMDgiLCAic2hhMjU2OmY0NWUxNzUwYjRkZGRjMDJiNmQ1YzM2NjViMzgwNTZjYTFlMmYwNGUzZTA4YjEwMGQ3MjNlMzlmZGQ1MTM3ZGUiLCAic2hhMjU2OmFkNjM4NmZlMzA1ZTkxMGMyZjk3ZGFlYWJmOTA2YjRhYmNjZDRiOWI5Mzk5NzdjYmQ5OTA2MTE1NzMxMGExZmQiLCAic2hhMjU2OjljNmNlYjIxMWViYzNmMDA4ZGVmODFjMmQwNTJlNDczZTJhZGY1NjAyMGY2OTE5YjEwMzkxZTdmZGI2NjRiMzEiXX19",
+      "repoDigests": [],
+      "architecture": "",
+      "os": "",
+      "labels": {
+        "dev.jactools.build-context": "6b88683",
+        "maintainer": "Apache Kafka",
+        "org.label-schema.build-date": "2025-05-12",
+        "org.label-schema.description": "Apache Kafka",
+        "org.label-schema.name": "kafka",
+        "org.label-schema.vcs-url": "https://github.com/apache/kafka"
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "name": "acl-libs",
+      "version": "2.3.2-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "LGPL-2.1-or-later AND GPL-2.0-or-later",
+          "spdxExpression": "LGPL-2.1-or-later AND GPL-2.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "activation",
+      "version": "1.1.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "CDDL-1.0",
+          "spdxExpression": "CDDL-1.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/activation-1.1.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/activation-1.1.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        },
+        {
+          "value": "GPL-2.0",
+          "spdxExpression": "GPL-2.0-only",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/activation-1.1.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/activation-1.1.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "alpine-baselayout",
+      "version": "3.6.8-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-only",
+          "spdxExpression": "GPL-2.0-only",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "alpine-baselayout-data",
+      "version": "3.6.8-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-only",
+          "spdxExpression": "GPL-2.0-only",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "alpine-keys",
+      "version": "2.5-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "alpine-release",
+      "version": "3.21.3-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "aopalliance-repackaged",
+      "version": "2.6.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/aopalliance-repackaged-2.6.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/aopalliance-repackaged-2.6.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "apk-tools",
+      "version": "2.14.6-r3",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-only",
+          "spdxExpression": "GPL-2.0-only",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "argparse4j",
+      "version": "0.7.0",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [
+            "https://raw.github.com/tatsuhiro-t/argparse4j/master/LICENSE.txt"
+          ],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/argparse4j-0.7.0.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/argparse4j-0.7.0.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "audience-annotations",
+      "version": "0.12.0",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/audience-annotations-0.12.0.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/audience-annotations-0.12.0.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "bash",
+      "version": "5.2.37-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "brotli-libs",
+      "version": "1.1.0-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "busybox",
+      "version": "1.37.0-r12",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-only",
+          "spdxExpression": "GPL-2.0-only",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "busybox-binsh",
+      "version": "1.37.0-r12",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-only",
+          "spdxExpression": "GPL-2.0-only",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ca-certificates",
+      "version": "20241121-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MPL-2.0 AND MIT",
+          "spdxExpression": "MPL-2.0 AND MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ca-certificates-bundle",
+      "version": "20241121-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MPL-2.0 AND MIT",
+          "spdxExpression": "MPL-2.0 AND MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "caffeine",
+      "version": "2.9.3",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/caffeine-2.9.3.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/caffeine-2.9.3.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "commons-beanutils",
+      "version": "1.9.4",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/commons-beanutils-1.9.4.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/commons-beanutils-1.9.4.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "commons-cli",
+      "version": "1.4",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/commons-cli-1.4.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/commons-cli-1.4.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "commons-collections",
+      "version": "3.2.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/commons-collections-3.2.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/commons-collections-3.2.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "commons-digester",
+      "version": "2.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/commons-digester-2.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/commons-digester-2.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "commons-io",
+      "version": "2.14.0",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/commons-io-2.14.0.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/commons-io-2.14.0.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "commons-lang3",
+      "version": "3.12.0",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/commons-lang3-3.12.0.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/commons-lang3-3.12.0.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "commons-logging",
+      "version": "1.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/commons-logging-1.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/commons-logging-1.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "commons-validator",
+      "version": "1.7",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/commons-validator-1.7.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/commons-validator-1.7.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "connect-api",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/connect-api-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/connect-api-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "connect-basic-auth-extension",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/connect-basic-auth-extension-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/connect-basic-auth-extension-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "connect-file",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/connect-file-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/connect-file-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "connect-json",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/connect-json-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/connect-json-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "connect-mirror",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/connect-mirror-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/connect-mirror-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "connect-mirror-client",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/connect-mirror-client-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/connect-mirror-client-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "connect-runtime",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/connect-runtime-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/connect-runtime-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "connect-transforms",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/connect-transforms-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/connect-transforms-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "coreutils",
+      "version": "9.5-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "coreutils-env",
+      "version": "9.5-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "coreutils-fmt",
+      "version": "9.5-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "coreutils-sha512sum",
+      "version": "9.5-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "encodings",
+      "version": "1.0.7-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "Domain",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        },
+        {
+          "value": "Public",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "error_prone_annotations",
+      "version": "2.10.0",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache 2.0",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [
+            "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          ],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/error_prone_annotations-2.10.0.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/error_prone_annotations-2.10.0.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "font-dejavu",
+      "version": "2.37-r5",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "Bitstream-Vera",
+          "spdxExpression": "Bitstream-Vera",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fontconfig",
+      "version": "2.15.0-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "freetype",
+      "version": "2.13.3-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "FTL OR GPL-2.0-or-later",
+          "spdxExpression": "FTL OR GPL-2.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gcompat",
+      "version": "1.1.0-r4",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "NCSA",
+          "spdxExpression": "NCSA",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gdbm",
+      "version": "1.24-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gmp",
+      "version": "6.3.0-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "LGPL-3.0-or-later OR GPL-2.0-or-later",
+          "spdxExpression": "LGPL-3.0-or-later OR GPL-2.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gnupg",
+      "version": "2.4.7-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gnupg-dirmngr",
+      "version": "2.4.7-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gnupg-gpgconf",
+      "version": "2.4.7-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gnupg-keyboxd",
+      "version": "2.4.7-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gnupg-utils",
+      "version": "2.4.7-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gnupg-wks-client",
+      "version": "2.4.7-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gnutls",
+      "version": "3.8.8-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "LGPL-2.1-or-later",
+          "spdxExpression": "LGPL-2.1-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gpg",
+      "version": "2.4.7-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gpg-agent",
+      "version": "2.4.7-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gpg-wks-server",
+      "version": "2.4.7-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gpgsm",
+      "version": "2.4.7-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gpgv",
+      "version": "2.4.7-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hk2-api",
+      "version": "2.6.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/hk2-api-2.6.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/hk2-api-2.6.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hk2-locator",
+      "version": "2.6.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/hk2-locator-2.6.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/hk2-locator-2.6.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hk2-utils",
+      "version": "2.6.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/hk2-utils-2.6.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/hk2-utils-2.6.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jackson-annotations",
+      "version": "2.16.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jackson-annotations-2.16.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jackson-annotations-2.16.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jackson-core",
+      "version": "2.16.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jackson-core-2.16.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jackson-core-2.16.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jackson-databind",
+      "version": "2.16.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jackson-databind-2.16.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jackson-databind-2.16.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jackson-dataformat-csv",
+      "version": "2.16.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jackson-dataformat-csv-2.16.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jackson-dataformat-csv-2.16.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jackson-datatype-jdk8",
+      "version": "2.16.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jackson-datatype-jdk8-2.16.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jackson-datatype-jdk8-2.16.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jackson-jaxrs-base",
+      "version": "2.16.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jackson-jaxrs-base-2.16.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jackson-jaxrs-base-2.16.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jackson-jaxrs-json-provider",
+      "version": "2.16.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jackson-jaxrs-json-provider-2.16.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jackson-jaxrs-json-provider-2.16.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jackson-module-afterburner",
+      "version": "2.16.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jackson-module-afterburner-2.16.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jackson-module-afterburner-2.16.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jackson-module-jaxb-annotations",
+      "version": "2.16.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jackson-module-jaxb-annotations-2.16.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jackson-module-jaxb-annotations-2.16.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jackson-module-scala_2.13",
+      "version": "2.16.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "UNKNOWN",
+          "spdxExpression": "UNKNOWN_d07c7a7362ec6be2137bdf8a8961dc4f58daf60c096e8a11f2654211b2b43e03",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jackson-module-scala_2.13-2.16.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jackson-module-scala_2.13-2.16.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jakarta.activation-api",
+      "version": "1.2.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.eclipse.org/org/documents/edl-v10.php",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jakarta.activation-api-1.2.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jakarta.activation-api-1.2.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jakarta.annotation-api",
+      "version": "1.3.5",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jakarta.annotation-api-1.3.5.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jakarta.annotation-api-1.3.5.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jakarta.inject",
+      "version": "2.6.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jakarta.inject-2.6.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jakarta.inject-2.6.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jakarta.validation-api",
+      "version": "2.0.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jakarta.validation-api-2.0.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jakarta.validation-api-2.0.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jakarta.ws.rs-api",
+      "version": "2.1.6",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jakarta.ws.rs-api-2.1.6.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jakarta.ws.rs-api-2.1.6.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jakarta.xml.bind-api",
+      "version": "2.3.3",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.eclipse.org/org/documents/edl-v10.php",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jakarta.xml.bind-api-2.3.3.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jakarta.xml.bind-api-2.3.3.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jansi-core",
+      "version": "3.25.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "javassist",
+      "version": "3.29.2-GA",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.mozilla.org/MPL/MPL-1.1.html, http://www.gnu.org/licenses/lgpl-2.1.html, https://www.apache.org/licenses/LICENSE-2.0",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/javassist-3.29.2-GA.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/javassist-3.29.2-GA.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "javax.activation-api",
+      "version": "1.2.0",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://github.com/javaee/activation/blob/master/LICENSE.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/javax.activation-api-1.2.0.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/javax.activation-api-1.2.0.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "javax.annotation-api",
+      "version": "1.3.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://github.com/javaee/javax.annotation/blob/master/LICENSE",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/javax.annotation-api-1.3.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/javax.annotation-api-1.3.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "javax.servlet-api",
+      "version": "3.1.0",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://glassfish.dev.java.net/nonav/public/CDDL+GPL.html",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/javax.servlet-api-3.1.0.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/javax.servlet-api-3.1.0.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "javax.ws.rs-api",
+      "version": "2.1.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/javax.ws.rs-api-2.1.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/javax.ws.rs-api-2.1.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jaxb-api",
+      "version": "2.3.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://oss.oracle.com/licenses/CDDL+GPL-1.1, https://oss.oracle.com/licenses/CDDL+GPL-1.1",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jaxb-api-2.3.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jaxb-api-2.3.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jctools-core",
+      "version": "4.0.5",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache License, Version 2.0",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [
+            "http://www.apache.org/licenses/LICENSE-2.0.txt"
+          ],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/netty-common-4.1.119.Final.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/netty-common-4.1.119.Final.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jersey-client",
+      "version": "2.39.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.eclipse.org/org/documents/edl-v10.php, https://opensource.org/licenses/BSD-2-Clause, http://www.apache.org/licenses/LICENSE-2.0.html, https://creativecommons.org/publicdomain/zero/1.0/, https://asm.ow2.io/license.html, jquery.org/license, http://www.opensource.org/licenses/mit-license.php, https://www.w3.org/Consortium/Legal/copyright-documents-19990405",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jersey-client-2.39.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jersey-client-2.39.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jersey-common",
+      "version": "2.39.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.apache.org/licenses/LICENSE-2.0.html, https://creativecommons.org/publicdomain/zero/1.0/",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jersey-common-2.39.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jersey-common-2.39.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jersey-container-servlet",
+      "version": "2.39.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.eclipse.org/org/documents/edl-v10.php, https://opensource.org/licenses/BSD-2-Clause, http://www.apache.org/licenses/LICENSE-2.0.html, https://creativecommons.org/publicdomain/zero/1.0/, https://asm.ow2.io/license.html, jquery.org/license, http://www.opensource.org/licenses/mit-license.php, https://www.w3.org/Consortium/Legal/copyright-documents-19990405",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jersey-container-servlet-2.39.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jersey-container-servlet-2.39.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jersey-container-servlet-core",
+      "version": "2.39.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.eclipse.org/org/documents/edl-v10.php, https://opensource.org/licenses/BSD-2-Clause, http://www.apache.org/licenses/LICENSE-2.0.html, https://creativecommons.org/publicdomain/zero/1.0/, https://asm.ow2.io/license.html, jquery.org/license, http://www.opensource.org/licenses/mit-license.php, https://www.w3.org/Consortium/Legal/copyright-documents-19990405",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jersey-container-servlet-core-2.39.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jersey-container-servlet-core-2.39.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jersey-hk2",
+      "version": "2.39.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.eclipse.org/org/documents/edl-v10.php, https://opensource.org/licenses/BSD-2-Clause, http://www.apache.org/licenses/LICENSE-2.0.html, https://creativecommons.org/publicdomain/zero/1.0/, https://asm.ow2.io/license.html, jquery.org/license, http://www.opensource.org/licenses/mit-license.php, https://www.w3.org/Consortium/Legal/copyright-documents-19990405",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jersey-hk2-2.39.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jersey-hk2-2.39.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jersey-server",
+      "version": "2.39.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html, http://www.apache.org/licenses/LICENSE-2.0.html, https://asm.ow2.io/license.html",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jersey-server-2.39.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jersey-server-2.39.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jetty-client",
+      "version": "9.4.57.v20241219",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0, https://www.eclipse.org/org/documents/epl-v10.php",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jetty-client-9.4.57.v20241219.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jetty-client-9.4.57.v20241219.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jetty-continuation",
+      "version": "9.4.57.v20241219",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0, https://www.eclipse.org/org/documents/epl-v10.php",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jetty-continuation-9.4.57.v20241219.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jetty-continuation-9.4.57.v20241219.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jetty-http",
+      "version": "9.4.57.v20241219",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0, https://www.eclipse.org/org/documents/epl-v10.php",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jetty-http-9.4.57.v20241219.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jetty-http-9.4.57.v20241219.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jetty-io",
+      "version": "9.4.57.v20241219",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0, https://www.eclipse.org/org/documents/epl-v10.php",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jetty-io-9.4.57.v20241219.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jetty-io-9.4.57.v20241219.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jetty-security",
+      "version": "9.4.57.v20241219",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0, https://www.eclipse.org/org/documents/epl-v10.php",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jetty-security-9.4.57.v20241219.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jetty-security-9.4.57.v20241219.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jetty-server",
+      "version": "9.4.57.v20241219",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0, https://www.eclipse.org/org/documents/epl-v10.php",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jetty-server-9.4.57.v20241219.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jetty-server-9.4.57.v20241219.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jetty-servlet",
+      "version": "9.4.57.v20241219",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0, https://www.eclipse.org/org/documents/epl-v10.php",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jetty-servlet-9.4.57.v20241219.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jetty-servlet-9.4.57.v20241219.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jetty-servlets",
+      "version": "9.4.57.v20241219",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0, https://www.eclipse.org/org/documents/epl-v10.php",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jetty-servlets-9.4.57.v20241219.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jetty-servlets-9.4.57.v20241219.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jetty-util",
+      "version": "9.4.57.v20241219",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0, https://www.eclipse.org/org/documents/epl-v10.php",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jetty-util-9.4.57.v20241219.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jetty-util-9.4.57.v20241219.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jetty-util-ajax",
+      "version": "9.4.57.v20241219",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0, https://www.eclipse.org/org/documents/epl-v10.php",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jetty-util-ajax-9.4.57.v20241219.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jetty-util-ajax-9.4.57.v20241219.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jline",
+      "version": "3.25.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://opensource.org/licenses/BSD-3-Clause",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jline-3.25.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jline-3.25.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jline-builtins",
+      "version": "3.25.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "jline-native",
+      "version": "3.25.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "jline-reader",
+      "version": "3.25.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "jline-remote-ssh",
+      "version": "3.25.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "jline-remote-telnet",
+      "version": "3.25.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "jline-style",
+      "version": "3.25.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "jline-terminal",
+      "version": "3.25.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "jline-terminal-ffm",
+      "version": "3.25.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "jline-terminal-jansi",
+      "version": "3.25.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "jline-terminal-jna",
+      "version": "3.25.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "jline-terminal-jni",
+      "version": "3.25.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "jopt-simple",
+      "version": "5.0.4",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.opensource.org/licenses/mit-license.php",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jopt-simple-5.0.4.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jopt-simple-5.0.4.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jose4j",
+      "version": "0.9.4",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jose4j-0.9.4.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jose4j-0.9.4.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jrt-fs",
+      "version": "21.0.7",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "jsr305",
+      "version": "3.0.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/jsr305-3.0.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/jsr305-3.0.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka-clients",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka-clients-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka-clients-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka-group-coordinator",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka-group-coordinator-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka-group-coordinator-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka-group-coordinator-api",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka-group-coordinator-api-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka-group-coordinator-api-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka-metadata",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka-metadata-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka-metadata-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka-raft",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka-raft-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka-raft-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka-server",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka-server-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka-server-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka-server-common",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka-server-common-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka-server-common-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka-shell",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka-shell-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka-shell-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka-storage",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka-storage-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka-storage-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka-storage-api",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka-storage-api-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka-storage-api-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka-streams",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka-streams-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka-streams-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka-streams-examples",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka-streams-examples-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka-streams-examples-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka-streams-scala_2.13",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka-streams-scala_2.13-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka-streams-scala_2.13-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka-streams-test-utils",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka-streams-test-utils-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka-streams-test-utils-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka-tools",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka-tools-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka-tools-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka-tools-api",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka-tools-api-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka-tools-api-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka-transaction-coordinator",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka-transaction-coordinator-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka-transaction-coordinator-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "kafka_2.13",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/kafka_2.13-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/kafka_2.13-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libassuan",
+      "version": "2.5.7-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "LGPL-2.1-or-later",
+          "spdxExpression": "LGPL-2.1-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libattr",
+      "version": "2.5.2-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "LGPL-2.1-or-later",
+          "spdxExpression": "LGPL-2.1-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libbz2",
+      "version": "1.0.8-r6",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "bzip2-1.0.6",
+          "spdxExpression": "bzip2-1.0.6",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libcrypto3",
+      "version": "3.3.3-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libexpat",
+      "version": "2.7.0-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libffi",
+      "version": "3.4.7-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libfontenc",
+      "version": "1.1.8-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libgcrypt",
+      "version": "1.10.3-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "LGPL-2.1-or-later AND GPL-2.0-or-later",
+          "spdxExpression": "LGPL-2.1-or-later AND GPL-2.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libgpg-error",
+      "version": "1.51-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+          "spdxExpression": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libidn2",
+      "version": "2.3.7-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+          "spdxExpression": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libintl",
+      "version": "0.22.5-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "LGPL-2.1-or-later",
+          "spdxExpression": "LGPL-2.1-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libksba",
+      "version": "1.6.7-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "LGPL-3.0-only AND GPL-2.0-only AND GPL-3.0-only",
+          "spdxExpression": "LGPL-3.0-only AND GPL-2.0-only AND GPL-3.0-only",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libldap",
+      "version": "2.6.8-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "OLDAP-2.8",
+          "spdxExpression": "OLDAP-2.8",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libncursesw",
+      "version": "6.5_p20241006-r3",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "X11",
+          "spdxExpression": "X11",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libpng",
+      "version": "1.6.47-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "Libpng",
+          "spdxExpression": "Libpng",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libproc2",
+      "version": "4.0.4-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+          "spdxExpression": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libsasl",
+      "version": "2.1.28-r8",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "BSD-3-Clause-Attribution AND BSD-4-Clause",
+          "spdxExpression": "BSD-3-Clause-Attribution AND BSD-4-Clause",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libssl3",
+      "version": "3.3.3-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libtasn1",
+      "version": "4.20.0-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "LGPL-2.1-or-later",
+          "spdxExpression": "LGPL-2.1-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libucontext",
+      "version": "1.3.2-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "ISC",
+          "spdxExpression": "ISC",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libunistring",
+      "version": "1.2-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+          "spdxExpression": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lz4-java",
+      "version": "1.8.0",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "maven-artifact",
+      "version": "3.9.6",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/maven-artifact-3.9.6.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/maven-artifact-3.9.6.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "metrics-core",
+      "version": "2.2.0",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "metrics-core",
+      "version": "4.1.12.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0.html",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/metrics-core-4.1.12.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/metrics-core-4.1.12.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "mkfontscale",
+      "version": "1.2.3-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "musl",
+      "version": "1.2.5-r9",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "musl-locales",
+      "version": "0.1.0-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "LGPL-3.0-only",
+          "spdxExpression": "LGPL-3.0-only",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "musl-locales-lang",
+      "version": "0.1.0-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "musl-obstack",
+      "version": "1.2.3-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-or-later",
+          "spdxExpression": "GPL-2.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "musl-utils",
+      "version": "1.2.5-r9",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT AND BSD-2-Clause AND GPL-2.0-or-later",
+          "spdxExpression": "MIT AND BSD-2-Clause AND GPL-2.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ncurses-terminfo-base",
+      "version": "6.5_p20241006-r3",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "X11",
+          "spdxExpression": "X11",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "nettle",
+      "version": "3.10-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+          "spdxExpression": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "netty-buffer",
+      "version": "4.1.119.Final",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/netty-buffer-4.1.119.Final.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/netty-buffer-4.1.119.Final.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "netty-codec",
+      "version": "4.1.119.Final",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/netty-codec-4.1.119.Final.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/netty-codec-4.1.119.Final.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "netty-common",
+      "version": "4.1.119.Final",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/netty-common-4.1.119.Final.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/netty-common-4.1.119.Final.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "netty-handler",
+      "version": "4.1.119.Final",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/netty-handler-4.1.119.Final.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/netty-handler-4.1.119.Final.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "netty-resolver",
+      "version": "4.1.119.Final",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/netty-resolver-4.1.119.Final.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/netty-resolver-4.1.119.Final.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "netty-transport",
+      "version": "4.1.119.Final",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/netty-transport-4.1.119.Final.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/netty-transport-4.1.119.Final.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "netty-transport-classes-epoll",
+      "version": "4.1.119.Final",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/netty-transport-classes-epoll-4.1.119.Final.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/netty-transport-classes-epoll-4.1.119.Final.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "netty-transport-native-epoll",
+      "version": "4.1.119.Final",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/netty-transport-native-epoll-4.1.119.Final.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/netty-transport-native-epoll-4.1.119.Final.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "netty-transport-native-unix-common",
+      "version": "4.1.119.Final",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/netty-transport-native-unix-common-4.1.119.Final.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/netty-transport-native-unix-common-4.1.119.Final.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "npth",
+      "version": "1.6-r4",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "LGPL-2.0-or-later",
+          "spdxExpression": "LGPL-2.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "openjdk",
+      "version": "21.0.7+6-LTS",
+      "type": "binary",
+      "language": "",
+      "licenses": []
+    },
+    {
+      "name": "openssl",
+      "version": "3.3.3-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "opentelemetry-proto",
+      "version": "1.0.0-alpha",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "osgi-resource-locator",
+      "version": "1.0.3",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.eclipse.org/legal/epl-2.0, https://www.gnu.org/software/classpath/license.html",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/osgi-resource-locator-1.0.3.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/osgi-resource-locator-1.0.3.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "p11-kit",
+      "version": "0.25.5-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "BSD-3-Clause",
+          "spdxExpression": "BSD-3-Clause",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "p11-kit-trust",
+      "version": "0.25.5-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "BSD-3-Clause",
+          "spdxExpression": "BSD-3-Clause",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "paranamer",
+      "version": "2.8",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "LICENSE.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/paranamer-2.8.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/paranamer-2.8.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pcollections",
+      "version": "4.0.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "pinentry",
+      "version": "1.3.1-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-or-later",
+          "spdxExpression": "GPL-2.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plexus-utils",
+      "version": "3.5.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/plexus-utils-3.5.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/plexus-utils-3.5.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "procps-ng",
+      "version": "4.0.4-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+          "spdxExpression": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "protobuf-java",
+      "version": "3.25.5",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://opensource.org/licenses/BSD-3-Clause",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/protobuf-java-3.25.5.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/protobuf-java-3.25.5.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "readline",
+      "version": "8.2.13-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "reflections",
+      "version": "0.10.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.wtfpl.net/, http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/reflections-0.10.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/reflections-0.10.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "reload4j",
+      "version": "1.2.25",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/reload4j-1.2.25.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/reload4j-1.2.25.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "rocksdbjni",
+      "version": "7.9.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "scala-collection-compat_2.13",
+      "version": "2.10.0",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "scala-java8-compat_2.13",
+      "version": "1.0.2",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://www.apache.org/licenses/LICENSE-2.0;description=Apache-2.0",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/scala-java8-compat_2.13-1.0.2.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/scala-java8-compat_2.13-1.0.2.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "scala-library",
+      "version": "2.13.15",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/scala-library-2.13.15.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/scala-library-2.13.15.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "scala-logging_2.13",
+      "version": "3.9.5",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0.html;description=Apache 2.0 License",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/scala-logging_2.13-3.9.5.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/scala-logging_2.13-3.9.5.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "scala-reflect",
+      "version": "2.13.15",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/scala-reflect-2.13.15.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/scala-reflect-2.13.15.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "scanelf",
+      "version": "1.3.8-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-only",
+          "spdxExpression": "GPL-2.0-only",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "skalibs-libs",
+      "version": "2.14.3.0-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "ISC",
+          "spdxExpression": "ISC",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "slf4j-api",
+      "version": "1.7.36",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "slf4j-reload4j",
+      "version": "1.7.36",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "snappy-java",
+      "version": "1.1.10.5",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/snappy-java-1.1.10.5.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/snappy-java-1.1.10.5.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "sqlite-libs",
+      "version": "3.48.0-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "blessing",
+          "spdxExpression": "blessing",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ssl_client",
+      "version": "1.37.0-r12",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-only",
+          "spdxExpression": "GPL-2.0-only",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "swagger-annotations",
+      "version": "2.2.8",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "\"Apache License 2.0\";link=\"http://www.apache.org/licenses/LICENSE-2.0.html\"",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/swagger-annotations-2.2.8.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/swagger-annotations-2.2.8.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "trogdor",
+      "version": "3.9.1",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "concluded",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/trogdor-3.9.1.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/trogdor-3.9.1.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "tzdata",
+      "version": "2025b-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "Public-Domain",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "utmps-libs",
+      "version": "0.1.2.3-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "ISC",
+          "spdxExpression": "ISC",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "zlib",
+      "version": "1.3.1-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "Zlib",
+          "spdxExpression": "Zlib",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:f45e1750b4dddc02b6d5c3665b38056ca1e2f04e3e08b100d723e39fdd5137de",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "zookeeper",
+      "version": "3.8.4",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "zookeeper-jute",
+      "version": "3.8.4",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": []
+    },
+    {
+      "name": "zstd-jni",
+      "version": "1.5.6-4",
+      "type": "java-archive",
+      "language": "java",
+      "licenses": [
+        {
+          "value": "https://opensource.org/licenses/BSD-2-Clause;description=BSD 2-Clause License",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/opt/kafka/libs/zstd-jni-1.5.6-4.jar",
+              "layerID": "sha256:f12837b3dca1379f286ec7293e4c5048460c930e80e10a93ce6f1a869b7c1c6b",
+              "accessPath": "/opt/kafka/libs/zstd-jni-1.5.6-4.jar",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "_note": "files inventory and per-artifact locations/cpes/purl trimmed; regenerate with syft for the full SBOM."
+}
