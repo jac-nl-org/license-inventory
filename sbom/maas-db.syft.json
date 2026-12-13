@@ -1,0 +1,1616 @@
+{
+  "schema": {
+    "version": "16.0.22",
+    "url": "https://raw.githubusercontent.com/anchore/syft/main/schema/json/schema-16.0.22.json"
+  },
+  "descriptor": {
+    "name": "syft",
+    "version": "1.21.0",
+    "configuration": {
+      "catalogers": {
+        "requested": {
+          "default": [
+            "image",
+            "file"
+          ]
+        },
+        "used": [
+          "alpm-db-cataloger",
+          "apk-db-cataloger",
+          "binary-classifier-cataloger",
+          "bitnami-cataloger",
+          "cargo-auditable-binary-cataloger",
+          "conan-info-cataloger",
+          "dotnet-packages-lock-cataloger",
+          "dotnet-portable-executable-cataloger",
+          "dpkg-db-cataloger",
+          "elf-binary-package-cataloger",
+          "file-content-cataloger",
+          "file-digest-cataloger",
+          "file-executable-cataloger",
+          "file-metadata-cataloger",
+          "go-module-binary-cataloger",
+          "graalvm-native-image-cataloger",
+          "java-archive-cataloger",
+          "java-jvm-cataloger",
+          "javascript-package-cataloger",
+          "linux-kernel-cataloger",
+          "lua-rock-cataloger",
+          "nix-store-cataloger",
+          "php-composer-installed-cataloger",
+          "php-pecl-serialized-cataloger",
+          "portage-cataloger",
+          "python-installed-package-cataloger",
+          "r-package-cataloger",
+          "rpm-db-cataloger",
+          "ruby-installed-gemspec-cataloger",
+          "wordpress-plugins-cataloger"
+        ]
+      },
+      "data-generation": {
+        "generate-cpes": true
+      },
+      "files": {
+        "content": {
+          "globs": null,
+          "skip-files-above-size": 0
+        },
+        "hashers": [
+          "sha-1",
+          "sha-256"
+        ],
+        "selection": "owned-by-package"
+      },
+      "licenses": {
+        "coverage": 75,
+        "include-unknown-license-content": false
+      },
+      "packages": {
+        "binary": [
+          "python-binary",
+          "python-binary-lib",
+          "pypy-binary-lib",
+          "go-binary",
+          "julia-binary",
+          "helm",
+          "redis-binary",
+          "java-binary-openjdk",
+          "java-binary-ibm",
+          "java-binary-oracle",
+          "java-binary-graalvm",
+          "java-binary-jdk",
+          "nodejs-binary",
+          "go-binary-hint",
+          "busybox-binary",
+          "util-linux-binary",
+          "haproxy-binary",
+          "perl-binary",
+          "php-cli-binary",
+          "php-fpm-binary",
+          "php-apache-binary",
+          "php-composer-binary",
+          "httpd-binary",
+          "memcached-binary",
+          "traefik-binary",
+          "arangodb-binary",
+          "postgresql-binary",
+          "mysql-binary",
+          "mysql-binary",
+          "mysql-binary",
+          "xtrabackup-binary",
+          "mariadb-binary",
+          "rust-standard-library-linux",
+          "rust-standard-library-macos",
+          "ruby-binary",
+          "erlang-binary",
+          "erlang-alpine-binary",
+          "erlang-library",
+          "swipl-binary",
+          "dart-binary",
+          "haskell-ghc-binary",
+          "haskell-cabal-binary",
+          "haskell-stack-binary",
+          "consul-binary",
+          "nginx-binary",
+          "bash-binary",
+          "openssl-binary",
+          "gcc-binary",
+          "fluent-bit-binary",
+          "wordpress-cli-binary",
+          "curl-binary",
+          "lighttpd-binary",
+          "proftpd-binary",
+          "zstd-binary",
+          "xz-binary",
+          "gzip-binary",
+          "sqlcipher-binary",
+          "jq-binary"
+        ],
+        "dotnet": {
+          "enable-certificate-validation": false
+        },
+        "golang": {
+          "local-mod-cache-dir": "/home/moody/go/pkg/mod",
+          "local-vendor-dir": "",
+          "main-module-version": {
+            "from-build-settings": true,
+            "from-contents": true,
+            "from-ld-flags": true
+          },
+          "proxies": [
+            "https://proxy.golang.org",
+            "direct"
+          ],
+          "search-local-mod-cache-licenses": false,
+          "search-local-vendor-licenses": false,
+          "search-remote-licenses": false
+        },
+        "java-archive": {
+          "include-indexed-archives": true,
+          "include-unindexed-archives": false,
+          "maven-base-url": "https://repo1.maven.org/maven2",
+          "maven-localrepository-dir": "/home/moody/.m2/repository",
+          "max-parent-recursive-depth": 0,
+          "resolve-transitive-dependencies": false,
+          "use-maven-localrepository": false,
+          "use-network": false
+        },
+        "javascript": {
+          "include-dev-dependencies": false,
+          "npm-base-url": "https://registry.npmjs.org",
+          "search-remote-licenses": false
+        },
+        "linux-kernel": {
+          "catalog-modules": true
+        },
+        "python": {
+          "guess-unpinned-requirements": false
+        }
+      },
+      "relationships": {
+        "exclude-binary-packages-with-file-ownership-overlap": true,
+        "package-file-ownership": true,
+        "package-file-ownership-overlap": true
+      },
+      "search": {
+        "scope": "squashed"
+      }
+    }
+  },
+  "distro": {
+    "prettyName": "Alpine Linux v3.25",
+    "name": "Alpine Linux",
+    "id": "alpine",
+    "versionID": "3.25.0",
+    "homeURL": "https://alpinelinux.org/",
+    "bugReportURL": "https://gitlab.alpinelinux.org/alpine/aports/-/issues"
+  },
+  "source": {
+    "id": "c0d9c7c63f0d6e2cd37a30429dc3a0e044d3738b52916a9532c7951d6939edd2",
+    "name": "/tmp/lic-maas-db-0.1.1.tar",
+    "version": "sha256:c0d9c7c63f0d6e2cd37a30429dc3a0e044d3738b52916a9532c7951d6939edd2",
+    "type": "image",
+    "metadata": {
+      "userInput": "/tmp/lic-maas-db-0.1.1.tar",
+      "imageID": "sha256:e0462e666b0d5a18c9e143dd6a0cac0b1cd95d8760b81f35e20fe158dd798691",
+      "manifestDigest": "sha256:c0d9c7c63f0d6e2cd37a30429dc3a0e044d3738b52916a9532c7951d6939edd2",
+      "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+      "tags": [
+        "docker/jacbeekers/maas-db:0.1.1"
+      ],
+      "imageSize": 310155810,
+      "layers": [
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:f9f9b7ca103292ac81a8ccdb82a3874cc27a33f3a46f479da289acf3af0fc871",
+          "size": 8652431
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:6d4633ed3e83d90041d8ed1b6483bcb47f9d5fbabff283e542a603977e3a5eb9",
+          "size": 3084
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:098cef9e497f18f57e14dde72477e445ab28e41386eebce59a5b51b075a80441",
+          "size": 2030913
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:84240b2db4c05892013bc16ba6083134c9524365d0861ee76f65a56fa2222626",
+          "size": 0
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+          "size": 299387242
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:afd9949b051234df07102ab75067ecc69eae345a286f9db3450f7816224130ba",
+          "size": 65258
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:2d92527bff8cbcd5c429bfa47852a9f42686ee23d86098688cf22b93b7e6b537",
+          "size": 16882
+        },
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:aabd7b3ae8ba5a247ac2310ad0aa29e9f72a9dba947736c706f4056226ca41fb",
+          "size": 0
+        }
+      ],
+      "manifest": "eyJzY2hlbWFWZXJzaW9uIjoyLCJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmRpc3RyaWJ1dGlvbi5tYW5pZmVzdC52Mitqc29uIiwiY29uZmlnIjp7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuY29udGFpbmVyLmltYWdlLnYxK2pzb24iLCJzaXplIjo4NjEyLCJkaWdlc3QiOiJzaGEyNTY6ZTA0NjJlNjY2YjBkNWExOGM5ZTE0M2RkNmEwY2FjMGIxY2Q5NWQ4NzYwYjgxZjM1ZTIwZmUxNThkZDc5ODY5MSJ9LCJsYXllcnMiOlt7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjo0MjA1MzIwLCJkaWdlc3QiOiJzaGEyNTY6ZjlmOWI3Y2ExMDMyOTJhYzgxYThjY2RiODJhMzg3NGNjMjdhMzNmM2E0NmY0NzlkYTI4OWFjZjNhZjBmYzg3MSJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjEwMDMsImRpZ2VzdCI6InNoYTI1Njo2ZDQ2MzNlZDNlODNkOTAwNDFkOGVkMWI2NDgzYmNiNDdmOWQ1ZmJhYmZmMjgzZTU0MmE2MDM5NzdlM2E1ZWI5In0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6ODUyNzkyLCJkaWdlc3QiOiJzaGEyNTY6MDk4Y2VmOWU0OTdmMThmNTdlMTRkZGU3MjQ3N2U0NDVhYjI4ZTQxMzg2ZWViY2U1OWE1YjUxYjA3NWE4MDQ0MSJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjExNiwiZGlnZXN0Ijoic2hhMjU2Ojg0MjQwYjJkYjRjMDU4OTIwMTNiYzE2YmE2MDgzMTM0Yzk1MjQzNjVkMDg2MWVlNzZmNjVhNTZmYTIyMjI2MjYifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxMTU2Nzc0OTAsImRpZ2VzdCI6InNoYTI1Njo2MjZjZjM3MDQ2YjFlNjZlYWE5MmQzMTUyOGVmN2RiN2EwNjRlNzkxN2NkZmQyMzk1MjlkOWQwNjAxMThmOTQzIn0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6MTkwMTAsImRpZ2VzdCI6InNoYTI1NjphZmQ5OTQ5YjA1MTIzNGRmMDcxMDJhYjc1MDY3ZWNjNjllYWUzNDVhMjg2ZjlkYjM0NTBmNzgxNjIyNDEzMGJhIn0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6NjEwNiwiZGlnZXN0Ijoic2hhMjU2OjJkOTI1MjdiZmY4Y2JjZDVjNDI5YmZhNDc4NTJhOWY0MjY4NmVlMjNkODYwOTg2ODhjZjIyYjkzYjdlNmI1MzcifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxODYsImRpZ2VzdCI6InNoYTI1NjphYWJkN2IzYWU4YmE1YTI0N2FjMjMxMGFkMGFhMjllOWY3MmE5ZGJhOTQ3NzM2YzcwNmY0MDU2MjI2Y2E0MWZiIn1dfQ==",
+      "config": "eyJhcmNoaXRlY3R1cmUiOiAiYXJtNjQiLCAiY29uZmlnIjogeyJFeHBvc2VkUG9ydHMiOiB7IjU0MzIvdGNwIjoge319LCAiRW52IjogWyJQQVRIPS91c3IvbG9jYWwvc2JpbjovdXNyL2xvY2FsL2JpbjovdXNyL3NiaW46L3Vzci9iaW46L3NiaW46L2JpbiIsICJHT1NVX1ZFUlNJT049MS4yMCIsICJMQU5HPWVuX1VTLnV0ZjgiLCAiUEdfTUFKT1I9MTgiLCAiUEdfVkVSU0lPTj0xOC43IiwgIlBHX1NIQTI1Nj00NDFkZmFlNDI4MGNhZTNlMDQyNWU1Zjg3NmY4MDU1OWZiMDczMWMxNDBmMWFhZTIyYjNlNWE1NGQwNDExYmZkIiwgIkRPQ0tFUl9QR19MTFZNX0RFUFM9bGx2bTIyLWRldiBcdFx0Y2xhbmcyMiIsICJQR0RBVEE9L3Zhci9saWIvcG9zdGdyZXNxbC8xOC9kb2NrZXIiXSwgIkVudHJ5cG9pbnQiOiBbImRvY2tlci1lbnRyeXBvaW50LnNoIl0sICJDbWQiOiBbInBvc3RncmVzIl0sICJWb2x1bWVzIjogeyIvdmFyL2xpYi9wb3N0Z3Jlc3FsIjoge319LCAiV29ya2luZ0RpciI6ICIvIiwgIlN0b3BTaWduYWwiOiAiU0lHSU5UIn0sICJjcmVhdGVkIjogIjIwMjYtMTItMDhUMDE6MjU6MDguMTA3MTQzMDM5WiIsICJoaXN0b3J5IjogW3siY3JlYXRlZCI6ICIyMDI2LTEyLTA0VDAxOjI2OjExLjA2OTk5MjUxNloiLCAiY3JlYXRlZF9ieSI6ICJBREQgYWxwaW5lLW1pbmlyb290ZnMtMy4yNS4wLWFhcmNoNjQudGFyLmd6IC8gIyBidWlsZGtpdCIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSwgeyJjcmVhdGVkIjogIjIwMjYtMTItMDRUMDE6MjY6MTEuMDY5OTkyNTE2WiIsICJjcmVhdGVkX2J5IjogIkNNRCBbXCIvYmluL3NoXCJdIiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsICJlbXB0eV9sYXllciI6IHRydWV9LCB7ImNyZWF0ZWQiOiAiMjAyNi0xMi0wOFQwMToyMjozMS4wMzkzOTgwMThaIiwgImNyZWF0ZWRfYnkiOiAiUlVOIC9iaW4vc2ggLWMgc2V0IC1ldXg7IFx0YWRkZ3JvdXAgLWcgNzAgLVMgcG9zdGdyZXM7IFx0YWRkdXNlciAtdSA3MCAtUyAtRCAtRyBwb3N0Z3JlcyAtSCAtaCAvdmFyL2xpYi9wb3N0Z3Jlc3FsIC1zIC9iaW4vc2ggcG9zdGdyZXM7IFx0XHRpbnN0YWxsIC0tdmVyYm9zZSAtLWRpcmVjdG9yeSAtLW93bmVyIHBvc3RncmVzIC0tZ3JvdXAgcG9zdGdyZXMgLS1tb2RlIDE3NzcgL3Zhci9saWIvcG9zdGdyZXNxbDsgXHRcdGluc3RhbGwgLS12ZXJib3NlIC0tZGlyZWN0b3J5IC0tb3duZXIgcG9zdGdyZXMgLS1ncm91cCBwb3N0Z3JlcyAtLW1vZGUgMzc3NyAvcnVuL3Bvc3RncmVzcWwgIyBidWlsZGtpdCIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSwgeyJjcmVhdGVkIjogIjIwMjYtMTItMDhUMDE6MjI6MzQuNDg5MDEzNTYyWiIsICJjcmVhdGVkX2J5IjogIkVOViBHT1NVX1ZFUlNJT049MS4yMCIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCAiZW1wdHlfbGF5ZXIiOiB0cnVlfSwgeyJjcmVhdGVkIjogIjIwMjYtMTItMDhUMDE6MjI6MzQuNDg5MDEzNTYyWiIsICJjcmVhdGVkX2J5IjogIlJVTiAvYmluL3NoIC1jIHNldCAtZXV4OyBcdFx0YXBrIGFkZCAtLW5vLWNhY2hlIC0tdmlydHVhbCAuZ29zdS1kZXBzIFx0XHRjYS1jZXJ0aWZpY2F0ZXMgXHRcdGRwa2cgXHRcdGdudXBnIFx0OyBcdFx0ZHBrZ0FyY2g9XCIkKGRwa2cgLS1wcmludC1hcmNoaXRlY3R1cmUgfCBhd2sgLUYtICd7IHByaW50ICRORiB9JylcIjsgXHR3Z2V0IC1PIC91c3IvbG9jYWwvYmluL2dvc3UgXCJodHRwczovL2dpdGh1Yi5jb20vdGlhbm9uL2dvc3UvcmVsZWFzZXMvZG93bmxvYWQvJEdPU1VfVkVSU0lPTi9nb3N1LSRkcGtnQXJjaFwiOyBcdHdnZXQgLU8gL3Vzci9sb2NhbC9iaW4vZ29zdS5hc2MgXCJodHRwczovL2dpdGh1Yi5jb20vdGlhbm9uL2dvc3UvcmVsZWFzZXMvZG93bmxvYWQvJEdPU1VfVkVSU0lPTi9nb3N1LSRkcGtnQXJjaC5hc2NcIjsgXHRcdGV4cG9ydCBHTlVQR0hPTUU9XCIkKG1rdGVtcCAtZClcIjsgXHRncGcgLS1iYXRjaCAtLWtleXNlcnZlciBoa3BzOi8va2V5cy5vcGVucGdwLm9yZyAtLXJlY3Yta2V5cyBCNDJGNjgxOTAwN0YwMEY4OEUzNjRGRDQwMzZBOUMyNUJGMzU3REQ0OyBcdGdwZyAtLWJhdGNoIC0tdmVyaWZ5IC91c3IvbG9jYWwvYmluL2dvc3UuYXNjIC91c3IvbG9jYWwvYmluL2dvc3U7IFx0Z3BnY29uZiAtLWtpbGwgYWxsOyBcdHJtIC1yZiBcIiRHTlVQR0hPTUVcIiAvdXNyL2xvY2FsL2Jpbi9nb3N1LmFzYzsgXHRcdGFwayBkZWwgLS1uby1uZXR3b3JrIC5nb3N1LWRlcHM7IFx0XHRjaG1vZCAreCAvdXNyL2xvY2FsL2Jpbi9nb3N1OyBcdGdvc3UgLS12ZXJzaW9uOyBcdGdvc3Ugbm9ib2R5IHRydWUgIyBidWlsZGtpdCIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSwgeyJjcmVhdGVkIjogIjIwMjYtMTItMDhUMDE6MjI6MzQuNDg5MDEzNTYyWiIsICJjcmVhdGVkX2J5IjogIkVOViBMQU5HPWVuX1VTLnV0ZjgiLCAiY29tbWVudCI6ICJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwgImVtcHR5X2xheWVyIjogdHJ1ZX0sIHsiY3JlYXRlZCI6ICIyMDI2LTEyLTA4VDAxOjIyOjM0LjU4Njc3NjI1NVoiLCAiY3JlYXRlZF9ieSI6ICJSVU4gL2Jpbi9zaCAtYyBta2RpciAvZG9ja2VyLWVudHJ5cG9pbnQtaW5pdGRiLmQgIyBidWlsZGtpdCIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSwgeyJjcmVhdGVkIjogIjIwMjYtMTItMDhUMDE6MjI6MzQuNTg2Nzc2MjU1WiIsICJjcmVhdGVkX2J5IjogIkVOViBQR19NQUpPUj0xOCIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCAiZW1wdHlfbGF5ZXIiOiB0cnVlfSwgeyJjcmVhdGVkIjogIjIwMjYtMTItMDhUMDE6MjI6MzQuNTg2Nzc2MjU1WiIsICJjcmVhdGVkX2J5IjogIkVOViBQR19WRVJTSU9OPTE4LjciLCAiY29tbWVudCI6ICJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwgImVtcHR5X2xheWVyIjogdHJ1ZX0sIHsiY3JlYXRlZCI6ICIyMDI2LTEyLTA4VDAxOjIyOjM0LjU4Njc3NjI1NVoiLCAiY3JlYXRlZF9ieSI6ICJFTlYgUEdfU0hBMjU2PTQ0MWRmYWU0MjgwY2FlM2UwNDI1ZTVmODc2ZjgwNTU5ZmIwNzMxYzE0MGYxYWFlMjJiM2U1YTU0ZDA0MTFiZmQiLCAiY29tbWVudCI6ICJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwgImVtcHR5X2xheWVyIjogdHJ1ZX0sIHsiY3JlYXRlZCI6ICIyMDI2LTEyLTA4VDAxOjIyOjM0LjU4Njc3NjI1NVoiLCAiY3JlYXRlZF9ieSI6ICJFTlYgRE9DS0VSX1BHX0xMVk1fREVQUz1sbHZtMjItZGV2IFx0XHRjbGFuZzIyIiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsICJlbXB0eV9sYXllciI6IHRydWV9LCB7ImNyZWF0ZWQiOiAiMjAyNi0xMi0wOFQwMToyNTowNy44MzU2NTMyNjNaIiwgImNyZWF0ZWRfYnkiOiAiUlVOIC9iaW4vc2ggLWMgc2V0IC1ldXg7IFx0XHR3Z2V0IC1PIHBvc3RncmVzcWwudGFyLmJ6MiBcImh0dHBzOi8vZnRwLnBvc3RncmVzcWwub3JnL3B1Yi9zb3VyY2UvdiRQR19WRVJTSU9OL3Bvc3RncmVzcWwtJFBHX1ZFUlNJT04udGFyLmJ6MlwiOyBcdGVjaG8gXCIkUEdfU0hBMjU2ICpwb3N0Z3Jlc3FsLnRhci5iejJcIiB8IHNoYTI1NnN1bSAtYyAtOyBcdG1rZGlyIC1wIC91c3Ivc3JjL3Bvc3RncmVzcWw7IFx0dGFyIFx0XHQtLWV4dHJhY3QgXHRcdC0tZmlsZSBwb3N0Z3Jlc3FsLnRhci5iejIgXHRcdC0tZGlyZWN0b3J5IC91c3Ivc3JjL3Bvc3RncmVzcWwgXHRcdC0tc3RyaXAtY29tcG9uZW50cyAxIFx0OyBcdHJtIHBvc3RncmVzcWwudGFyLmJ6MjsgXHRcdGFwayBhZGQgLS1uby1jYWNoZSAtLXZpcnR1YWwgLmJ1aWxkLWRlcHMgXHRcdCRET0NLRVJfUEdfTExWTV9ERVBTIFx0XHRiaXNvbiBcdFx0Y29yZXV0aWxzIFx0XHRkcGtnLWRldiBkcGtnIFx0XHRmbGV4IFx0XHRnKysgXHRcdGdjYyBcdFx0a3JiNS1kZXYgXHRcdGxpYmMtZGV2IFx0XHRsaWJlZGl0LWRldiBcdFx0bGlieG1sMi1kZXYgXHRcdGxpYnhzbHQtZGV2IFx0XHRsaW51eC1oZWFkZXJzIFx0XHRtYWtlIFx0XHRvcGVubGRhcC1kZXYgXHRcdG9wZW5zc2wtZGV2IFx0XHRwZXJsLWRldiBcdFx0cGVybC1pcGMtcnVuIFx0XHRwZXJsLXV0aWxzIFx0XHRweXRob24zLWRldiBcdFx0dGNsLWRldiBcdFx0dXRpbC1saW51eC1kZXYgXHRcdHpsaWItZGV2IFx0XHRpY3UtZGV2IFx0XHRsejQtZGV2IFx0XHR6c3RkLWRldiBcdFx0Y3VybC1kZXYgXHRcdGxpYnVyaW5nLWRldiBcdDsgXHRcdGNkIC91c3Ivc3JjL3Bvc3RncmVzcWw7IFx0YXdrICckMSA9PSBcIiNkZWZpbmVcIiAmJiAkMiA9PSBcIkRFRkFVTFRfUEdTT0NLRVRfRElSXCIgJiYgJDMgPT0gXCJcXFwiL3RtcFxcXCJcIiB7ICQzID0gXCJcXFwiL3J1bi9wb3N0Z3Jlc3FsXFxcIlwiOyBwcmludDsgbmV4dCB9IHsgcHJpbnQgfScgc3JjL2luY2x1ZGUvcGdfY29uZmlnX21hbnVhbC5oID4gc3JjL2luY2x1ZGUvcGdfY29uZmlnX21hbnVhbC5oLm5ldzsgXHRncmVwICcvcnVuL3Bvc3RncmVzcWwnIHNyYy9pbmNsdWRlL3BnX2NvbmZpZ19tYW51YWwuaC5uZXc7IFx0bXYgc3JjL2luY2x1ZGUvcGdfY29uZmlnX21hbnVhbC5oLm5ldyBzcmMvaW5jbHVkZS9wZ19jb25maWdfbWFudWFsLmg7IFx0Z251QXJjaD1cIiQoZHBrZy1hcmNoaXRlY3R1cmUgLS1xdWVyeSBERUJfQlVJTERfR05VX1RZUEUpXCI7IFx0XHRleHBvcnQgTExWTV9DT05GSUc9XCIvdXNyL2xpYi9sbHZtMjIvYmluL2xsdm0tY29uZmlnXCI7IFx0ZXhwb3J0IENMQU5HPWNsYW5nLTIyOyBcdFx0Li9jb25maWd1cmUgXHRcdC0tZW5hYmxlLW9wdGlvbi1jaGVja2luZz1mYXRhbCBcdFx0LS1idWlsZD1cIiRnbnVBcmNoXCIgXHRcdC0tZW5hYmxlLWludGVnZXItZGF0ZXRpbWVzIFx0XHQtLWVuYWJsZS10YXAtdGVzdHMgXHRcdC0tZGlzYWJsZS1ycGF0aCBcdFx0LS13aXRoLXV1aWQ9ZTJmcyBcdFx0LS13aXRoLXBncG9ydD01NDMyIFx0XHQtLXdpdGgtc3lzdGVtLXR6ZGF0YT0vdXNyL3NoYXJlL3pvbmVpbmZvIFx0XHQtLXByZWZpeD0vdXNyL2xvY2FsIFx0XHQtLXdpdGgtaW5jbHVkZXM9L3Vzci9sb2NhbC9pbmNsdWRlIFx0XHQtLXdpdGgtbGlicmFyaWVzPS91c3IvbG9jYWwvbGliIFx0XHQtLXdpdGgtZ3NzYXBpIFx0XHQtLXdpdGgtaWN1IFx0XHQtLXdpdGgtbGRhcCBcdFx0LS13aXRoLWxpYmN1cmwgXHRcdC0td2l0aC1saWJ1cmluZyBcdFx0LS13aXRoLWxpYnhtbCBcdFx0LS13aXRoLWxpYnhzbHQgXHRcdC0td2l0aC1sbHZtIFx0XHQtLXdpdGgtbHo0IFx0XHQtLXdpdGgtb3BlbnNzbCBcdFx0LS13aXRoLXBlcmwgXHRcdC0td2l0aC1weXRob24gXHRcdC0td2l0aC10Y2wgXHRcdC0td2l0aC16c3RkIFx0OyBcdG1ha2UgLWogXCIkKG5wcm9jKVwiIHdvcmxkLWJpbjsgXHRtYWtlIGluc3RhbGwtd29ybGQtYmluOyBcdG1ha2UgLUMgY29udHJpYiBpbnN0YWxsOyBcdFx0cnVuRGVwcz1cIiQoIFx0XHRzY2FuZWxmIC0tbmVlZGVkIC0tbm9iYW5uZXIgLS1mb3JtYXQgJyVuI3AnIC0tcmVjdXJzaXZlIC91c3IvbG9jYWwgXHRcdFx0fCB0ciAnLCcgJ1xcbicgXHRcdFx0fCBzb3J0IC11IFx0XHRcdHwgYXdrICdzeXN0ZW0oXCJbIC1lIC91c3IvbG9jYWwvbGliL1wiICQxIFwiIF1cIikgPT0gMCB7IG5leHQgfSB7IHByaW50IFwic286XCIgJDEgfScgXHRcdFx0fCBncmVwIC12IC1lIHBlcmwgLWUgcHl0aG9uIC1lIHRjbCBcdClcIjsgXHRhcGsgYWRkIC0tbm8tY2FjaGUgLS12aXJ0dWFsIC5wb3N0Z3Jlc3FsLXJ1bmRlcHMgXHRcdCRydW5EZXBzIFx0XHRiYXNoIFx0XHR0emRhdGEgXHRcdHpzdGQgXHRcdGljdS1kYXRhLWZ1bGwgXHRcdCQoWyBcIiQoYXBrIC0tcHJpbnQtYXJjaClcIiAhPSAncHBjNjRsZScgXSAmJiBlY2hvICduc3Nfd3JhcHBlcicpIFx0OyBcdGFwayBkZWwgLS1uby1uZXR3b3JrIC5idWlsZC1kZXBzOyBcdGNkIC87IFx0cm0gLXJmIFx0XHQvdXNyL3NyYy9wb3N0Z3Jlc3FsIFx0XHQvdXNyL2xvY2FsL3NoYXJlL2RvYyBcdFx0L3Vzci9sb2NhbC9zaGFyZS9tYW4gXHQ7IFx0XHRwb3N0Z3JlcyAtLXZlcnNpb24gIyBidWlsZGtpdCIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSwgeyJjcmVhdGVkIjogIjIwMjYtMTItMDhUMDE6MjU6MDcuOTU5MDY4MDgyWiIsICJjcmVhdGVkX2J5IjogIlJVTiAvYmluL3NoIC1jIHNldCAtZXV4OyBcdGNwIC12IC91c3IvbG9jYWwvc2hhcmUvcG9zdGdyZXNxbC9wb3N0Z3Jlc3FsLmNvbmYuc2FtcGxlIC91c3IvbG9jYWwvc2hhcmUvcG9zdGdyZXNxbC9wb3N0Z3Jlc3FsLmNvbmYuc2FtcGxlLm9yaWc7IFx0c2VkIC1yaSBcInMhXiM/KGxpc3Rlbl9hZGRyZXNzZXMpXFxzKj1cXHMqXFxTKy4qIVxcMSA9ICcqJyFcIiAvdXNyL2xvY2FsL3NoYXJlL3Bvc3RncmVzcWwvcG9zdGdyZXNxbC5jb25mLnNhbXBsZTsgXHRncmVwIC1GIFwibGlzdGVuX2FkZHJlc3NlcyA9ICcqJ1wiIC91c3IvbG9jYWwvc2hhcmUvcG9zdGdyZXNxbC9wb3N0Z3Jlc3FsLmNvbmYuc2FtcGxlICMgYnVpbGRraXQiLCAiY29tbWVudCI6ICJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0sIHsiY3JlYXRlZCI6ICIyMDI2LTEyLTA4VDAxOjI1OjA3Ljk1OTA2ODA4MloiLCAiY3JlYXRlZF9ieSI6ICJFTlYgUEdEQVRBPS92YXIvbGliL3Bvc3RncmVzcWwvMTgvZG9ja2VyIiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsICJlbXB0eV9sYXllciI6IHRydWV9LCB7ImNyZWF0ZWQiOiAiMjAyNi0xMi0wOFQwMToyNTowNy45NTkwNjgwODJaIiwgImNyZWF0ZWRfYnkiOiAiVk9MVU1FIFsvdmFyL2xpYi9wb3N0Z3Jlc3FsXSIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCAiZW1wdHlfbGF5ZXIiOiB0cnVlfSwgeyJjcmVhdGVkIjogIjIwMjYtMTItMDhUMDE6MjU6MDguMDA4ODMwNDQxWiIsICJjcmVhdGVkX2J5IjogIkNPUFkgZG9ja2VyLWVudHJ5cG9pbnQuc2ggZG9ja2VyLWVuc3VyZS1pbml0ZGIuc2ggL3Vzci9sb2NhbC9iaW4vICMgYnVpbGRraXQiLCAiY29tbWVudCI6ICJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0sIHsiY3JlYXRlZCI6ICIyMDI2LTEyLTA4VDAxOjI1OjA4LjEwNzE0MzAzOVoiLCAiY3JlYXRlZF9ieSI6ICJSVU4gL2Jpbi9zaCAtYyBsbiAtc1QgZG9ja2VyLWVuc3VyZS1pbml0ZGIuc2ggL3Vzci9sb2NhbC9iaW4vZG9ja2VyLWVuZm9yY2UtaW5pdGRiLnNoICMgYnVpbGRraXQiLCAiY29tbWVudCI6ICJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0sIHsiY3JlYXRlZCI6ICIyMDI2LTEyLTA4VDAxOjI1OjA4LjEwNzE0MzAzOVoiLCAiY3JlYXRlZF9ieSI6ICJFTlRSWVBPSU5UIFtcImRvY2tlci1lbnRyeXBvaW50LnNoXCJdIiwgImNvbW1lbnQiOiAiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsICJlbXB0eV9sYXllciI6IHRydWV9LCB7ImNyZWF0ZWQiOiAiMjAyNi0xMi0wOFQwMToyNTowOC4xMDcxNDMwMzlaIiwgImNyZWF0ZWRfYnkiOiAiU1RPUFNJR05BTCBTSUdJTlQiLCAiY29tbWVudCI6ICJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwgImVtcHR5X2xheWVyIjogdHJ1ZX0sIHsiY3JlYXRlZCI6ICIyMDI2LTEyLTA4VDAxOjI1OjA4LjEwNzE0MzAzOVoiLCAiY3JlYXRlZF9ieSI6ICJFWFBPU0UgbWFwWzU0MzIvdGNwOnt9XSIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCAiZW1wdHlfbGF5ZXIiOiB0cnVlfSwgeyJjcmVhdGVkIjogIjIwMjYtMTItMDhUMDE6MjU6MDguMTA3MTQzMDM5WiIsICJjcmVhdGVkX2J5IjogIkNNRCBbXCJwb3N0Z3Jlc1wiXSIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCAiZW1wdHlfbGF5ZXIiOiB0cnVlfSwgeyJjcmVhdGVkIjogIjIwMjYtMTItMDhUMDE6MjU6MDguMTA3MTQzMDM5WiIsICJjcmVhdGVkX2J5IjogIkVYUE9TRSA1NDMyL3RjcCIsICJjb21tZW50IjogImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCAiZW1wdHlfbGF5ZXIiOiB0cnVlfV0sICJvcyI6ICJsaW51eCIsICJyb290ZnMiOiB7InR5cGUiOiAibGF5ZXJzIiwgImRpZmZfaWRzIjogWyJzaGEyNTY6ZjlmOWI3Y2ExMDMyOTJhYzgxYThjY2RiODJhMzg3NGNjMjdhMzNmM2E0NmY0NzlkYTI4OWFjZjNhZjBmYzg3MSIsICJzaGEyNTY6NmQ0NjMzZWQzZTgzZDkwMDQxZDhlZDFiNjQ4M2JjYjQ3ZjlkNWZiYWJmZjI4M2U1NDJhNjAzOTc3ZTNhNWViOSIsICJzaGEyNTY6MDk4Y2VmOWU0OTdmMThmNTdlMTRkZGU3MjQ3N2U0NDVhYjI4ZTQxMzg2ZWViY2U1OWE1YjUxYjA3NWE4MDQ0MSIsICJzaGEyNTY6ODQyNDBiMmRiNGMwNTg5MjAxM2JjMTZiYTYwODMxMzRjOTUyNDM2NWQwODYxZWU3NmY2NWE1NmZhMjIyMjYyNiIsICJzaGEyNTY6NjI2Y2YzNzA0NmIxZTY2ZWFhOTJkMzE1MjhlZjdkYjdhMDY0ZTc5MTdjZGZkMjM5NTI5ZDlkMDYwMTE4Zjk0MyIsICJzaGEyNTY6YWZkOTk0OWIwNTEyMzRkZjA3MTAyYWI3NTA2N2VjYzY5ZWFlMzQ1YTI4NmY5ZGIzNDUwZjc4MTYyMjQxMzBiYSIsICJzaGEyNTY6MmQ5MjUyN2JmZjhjYmNkNWM0MjliZmE0Nzg1MmE5ZjQyNjg2ZWUyM2Q4NjA5ODY4OGNmMjJiOTNiN2U2YjUzNyIsICJzaGEyNTY6YWFiZDdiM2FlOGJhNWEyNDdhYzIzMTBhZDBhYTI5ZTlmNzJhOWRiYTk0NzczNmM3MDZmNDA1NjIyNmNhNDFmYiJdfX0=",
+      "repoDigests": [],
+      "architecture": "",
+      "os": ""
+    }
+  },
+  "artifacts": [
+    {
+      "name": ".postgresql-rundeps",
+      "version": "20261208.012506",
+      "type": "apk",
+      "language": "",
+      "licenses": []
+    },
+    {
+      "name": "alpine-baselayout",
+      "version": "3.8.0-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-only",
+          "spdxExpression": "GPL-2.0-only",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "alpine-baselayout-data",
+      "version": "3.8.0-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-only",
+          "spdxExpression": "GPL-2.0-only",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "alpine-keys",
+      "version": "2.6-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "alpine-release",
+      "version": "3.25.0-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "apk-tools",
+      "version": "3.0.11-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-only",
+          "spdxExpression": "GPL-2.0-only",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "bash",
+      "version": "5.3.9-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "brotli-libs",
+      "version": "1.2.1-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "busybox",
+      "version": "1.38.0-r9",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-only",
+          "spdxExpression": "GPL-2.0-only",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "busybox-binsh",
+      "version": "1.38.0-r9",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-only",
+          "spdxExpression": "GPL-2.0-only",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "c-ares",
+      "version": "1.34.9-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ca-certificates-bundle",
+      "version": "20261020-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MPL-2.0 AND MIT",
+          "spdxExpression": "MPL-2.0 AND MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "gdbm",
+      "version": "1.26-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "github.com/moby/sys/user",
+      "version": "v0.4.1",
+      "type": "go-module",
+      "language": "go",
+      "licenses": []
+    },
+    {
+      "name": "github.com/tianon/gosu",
+      "version": "v1.20.0",
+      "type": "go-module",
+      "language": "go",
+      "licenses": []
+    },
+    {
+      "name": "golang.org/x/sys",
+      "version": "v0.1.0",
+      "type": "go-module",
+      "language": "go",
+      "licenses": []
+    },
+    {
+      "name": "icu-data-full",
+      "version": "78.3-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "ICU",
+          "spdxExpression": "ICU",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "icu-libs",
+      "version": "78.3-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "ICU",
+          "spdxExpression": "ICU",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "keyutils-libs",
+      "version": "1.6.3-r4",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-or-later AND LGPL-2.0-or-later",
+          "spdxExpression": "GPL-2.0-or-later AND LGPL-2.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "krb5-conf",
+      "version": "1.0-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "krb5-libs",
+      "version": "1.22.3-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libapk",
+      "version": "3.0.11-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-only",
+          "spdxExpression": "GPL-2.0-only",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libcom_err",
+      "version": "1.47.4-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-or-later AND LGPL-2.0-or-later AND BSD-3-Clause AND MIT",
+          "spdxExpression": "GPL-2.0-or-later AND LGPL-2.0-or-later AND BSD-3-Clause AND MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libcrypto3",
+      "version": "3.5.10-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libcurl",
+      "version": "8.23.0-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "curl",
+          "spdxExpression": "curl",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libedit",
+      "version": "20260512.3.1-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "BSD-3-Clause",
+          "spdxExpression": "BSD-3-Clause",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libffi",
+      "version": "3.8.2-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libgcc",
+      "version": "15.2.0-r9",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+          "spdxExpression": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libidn2",
+      "version": "2.3.8-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+          "spdxExpression": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libldap",
+      "version": "2.6.15-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "OLDAP-2.8",
+          "spdxExpression": "OLDAP-2.8",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libncursesw",
+      "version": "6.6_p20261114-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "X11",
+          "spdxExpression": "X11",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libpsl",
+      "version": "0.21.5-r3",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libsasl",
+      "version": "2.1.28-r9",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "BSD-3-Clause-Attribution AND BSD-4-Clause",
+          "spdxExpression": "BSD-3-Clause-Attribution AND BSD-4-Clause",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libssl3",
+      "version": "3.5.10-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libstdc++",
+      "version": "15.2.0-r9",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+          "spdxExpression": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libunistring",
+      "version": "1.4.2-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+          "spdxExpression": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "liburing",
+      "version": "2.15-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "LGPL-2.1-or-later OR MIT",
+          "spdxExpression": "LGPL-2.1-or-later OR MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libuuid",
+      "version": "2.42.4-r3",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "BSD-3-Clause",
+          "spdxExpression": "BSD-3-Clause",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libverto",
+      "version": "0.3.2-r2",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libxml2",
+      "version": "2.13.9-r5",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "libxslt",
+      "version": "1.1.43-r4",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "X11",
+          "spdxExpression": "X11",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "llvm22-libs",
+      "version": "22.1.8-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "Apache-2.0",
+          "spdxExpression": "Apache-2.0",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lz4-libs",
+      "version": "1.10.0-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "BSD-2-Clause AND GPL-2.0-or-later",
+          "spdxExpression": "BSD-2-Clause AND GPL-2.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "musl",
+      "version": "1.2.6-r7",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "musl-utils",
+      "version": "1.2.6-r7",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT AND BSD-2-Clause AND GPL-2.0-or-later",
+          "spdxExpression": "MIT AND BSD-2-Clause AND GPL-2.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ncurses-terminfo-base",
+      "version": "6.6_p20261114-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "X11",
+          "spdxExpression": "X11",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "nghttp2-libs",
+      "version": "1.71.0-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "nss_wrapper",
+      "version": "1.1.12-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "BSD-3-Clause",
+          "spdxExpression": "BSD-3-Clause",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "postgresql",
+      "version": "18.7",
+      "type": "binary",
+      "language": "",
+      "licenses": []
+    },
+    {
+      "name": "readline",
+      "version": "8.3.3-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-3.0-or-later",
+          "spdxExpression": "GPL-3.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "scanelf",
+      "version": "1.3.11-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-only",
+          "spdxExpression": "GPL-2.0-only",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ssl_client",
+      "version": "1.38.0-r9",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "GPL-2.0-only",
+          "spdxExpression": "GPL-2.0-only",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "stdlib",
+      "version": "go1.24.6",
+      "type": "go-module",
+      "language": "go",
+      "licenses": [
+        {
+          "value": "BSD-3-Clause",
+          "spdxExpression": "BSD-3-Clause",
+          "type": "declared",
+          "urls": [],
+          "locations": []
+        }
+      ]
+    },
+    {
+      "name": "tzdata",
+      "version": "2026f-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "Public-Domain",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "xz-libs",
+      "version": "5.8.5-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "0BSD",
+          "spdxExpression": "0BSD",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        },
+        {
+          "value": "AND",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        },
+        {
+          "value": "GPL-2.0-or-later",
+          "spdxExpression": "GPL-2.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        },
+        {
+          "value": "LGPL-2.1-or-later",
+          "spdxExpression": "LGPL-2.1-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        },
+        {
+          "value": "Public-Domain",
+          "spdxExpression": "",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "zlib",
+      "version": "1.4-r0",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "Zlib",
+          "spdxExpression": "Zlib",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "zstd",
+      "version": "1.6.0-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "BSD-3-Clause OR GPL-2.0-or-later",
+          "spdxExpression": "BSD-3-Clause OR GPL-2.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "zstd-libs",
+      "version": "1.6.0-r1",
+      "type": "apk",
+      "language": "",
+      "licenses": [
+        {
+          "value": "BSD-3-Clause OR GPL-2.0-or-later",
+          "spdxExpression": "BSD-3-Clause OR GPL-2.0-or-later",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/lib/apk/db/installed",
+              "layerID": "sha256:626cf37046b1e66eaa92d31528ef7db7a064e7917cdfd239529d9d060118f943",
+              "accessPath": "/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "_note": "files inventory and per-artifact locations/cpes/purl trimmed; regenerate with syft for the full SBOM."
+}

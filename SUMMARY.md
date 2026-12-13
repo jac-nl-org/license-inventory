@@ -10,8 +10,7 @@ This inventory covers **only images we build and own**. Upstream mirrors / re-pu
 
 ## Summary
 
-- **28** images inventoried · **12510** total components · **5374** copyleft-family components
-- **11** images currently **BLOCKED** by a registry content-negotiation defect (see below)
+- **39** images inventoried · **14956** total components · **6150** copyleft-family components
 
 ## Images
 
@@ -29,16 +28,16 @@ This inventory covers **only images we build and own**. Upstream mirrors / re-pu
 | `dq-made-easy-python-base` | `latest` | 472 | 350 | [licenses/dq-made-easy-python-base.md](licenses/dq-made-easy-python-base.md) |
 | `dq-made-easy-seed` | `latest` | 513 | 354 | [licenses/dq-made-easy-seed.md](licenses/dq-made-easy-seed.md) |
 | `dq-made-easy-test` | `latest` | 548 | 221 | [licenses/dq-made-easy-test.md](licenses/dq-made-easy-test.md) |
-| `dq-made-easy-ui` | `latest` | — | — | _blocked_ |
-| `maas-api` | `1.0.62` | — | — | _blocked_ |
-| `maas-bff` | `1.0.48` | — | — | _blocked_ |
-| `maas-central-repo` | `1.0.54` | — | — | _blocked_ |
-| `maas-control-plane` | `1.0.46` | — | — | _blocked_ |
-| `maas-coordinator` | `1.0.46` | — | — | _blocked_ |
-| `maas-db` | `0.1.1` | — | — | _blocked_ |
-| `maas-orchestrator` | `1.0.46` | — | — | _blocked_ |
-| `maas-scenario-catalog` | `1.0.46` | — | — | _blocked_ |
-| `maas-web` | `1.0.56` | — | — | _blocked_ |
+| `dq-made-easy-ui` | `latest` | 152 | 107 | [licenses/dq-made-easy-ui.md](licenses/dq-made-easy-ui.md) |
+| `maas-api` | `1.0.63` | 143 | 79 | [licenses/maas-api.md](licenses/maas-api.md) |
+| `maas-bff` | `1.0.49` | 137 | 78 | [licenses/maas-bff.md](licenses/maas-bff.md) |
+| `maas-central-repo` | `1.0.55` | 127 | 78 | [licenses/maas-central-repo.md](licenses/maas-central-repo.md) |
+| `maas-control-plane` | `1.0.47` | 126 | 78 | [licenses/maas-control-plane.md](licenses/maas-control-plane.md) |
+| `maas-coordinator` | `1.0.47` | 124 | 77 | [licenses/maas-coordinator.md](licenses/maas-coordinator.md) |
+| `maas-db` | `0.1.1` | 58 | 24 | [licenses/maas-db.md](licenses/maas-db.md) |
+| `maas-orchestrator` | `1.0.47` | 123 | 77 | [licenses/maas-orchestrator.md](licenses/maas-orchestrator.md) |
+| `maas-scenario-catalog` | `1.0.47` | 125 | 78 | [licenses/maas-scenario-catalog.md](licenses/maas-scenario-catalog.md) |
+| `maas-web` | `1.0.58` | 71 | 21 | [licenses/maas-web.md](licenses/maas-web.md) |
 | `metadata-catalog-seam` | `0.1.2` | 108 | 77 | [licenses/metadata-catalog-seam.md](licenses/metadata-catalog-seam.md) |
 | `our-vantage` | `0.1.8` | 152 | 107 | [licenses/our-vantage.md](licenses/our-vantage.md) |
 | `our-vantage-bff` | `0.1.1` | 114 | 76 | [licenses/our-vantage-bff.md](licenses/our-vantage-bff.md) |
@@ -55,23 +54,7 @@ This inventory covers **only images we build and own**. Upstream mirrors / re-pu
 | `platform-python-base` | `latest` | 472 | 350 | [licenses/platform-python-base.md](licenses/platform-python-base.md) |
 | `platform-test-base` | `latest` | 452 | 218 | [licenses/platform-test-base.md](licenses/platform-test-base.md) |
 | `platform-trino` | `latest` | 925 | 68 | [licenses/platform-trino.md](licenses/platform-trino.md) |
-| `platform-wekan` | `v13.13` | — | — | _blocked_ |
-
-## Blocked images (orphaned indexes)
-
-These images could not be scanned because their **child (per-arch) manifests are missing from the source registry** — the top-level index serves, but every child manifest 404s on all Accept headers (the *orphaned-index* failure mode described in `platform-foundation/docs/infra/REGISTRY_CONTENT_NEGOTIATION_BUG.md`). They were pushed under an older registry version and need a **re-push from the local docker daemon** to restore their children. The images themselves are unaffected; this is a registry-state issue.
-
-- `dq-made-easy-ui:latest`
-- `maas-api:1.0.62`
-- `maas-bff:1.0.48`
-- `maas-central-repo:1.0.54`
-- `maas-control-plane:1.0.46`
-- `maas-coordinator:1.0.46`
-- `maas-orchestrator:1.0.46`
-- `maas-scenario-catalog:1.0.46`
-- `maas-web:1.0.56`
-- `maas-db:0.1.1`
-- `platform-wekan:v13.13`
+| `platform-wekan` | `v13.13` | 1260 | 79 | [licenses/platform-wekan.md](licenses/platform-wekan.md) |
 
 ## Method & caveats
 

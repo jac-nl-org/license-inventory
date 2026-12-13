@@ -3,44 +3,200 @@
   "registry": "jacloud.site",
   "namespace": "docker/jacbeekers",
   "images": [
-    {"image": "platform-kong", "tag": "latest", "repo": "platform-foundation"},
-    {"image": "platform-keycloak", "tag": "latest", "repo": "platform-foundation"},
-    {"image": "platform-kafka", "tag": "latest", "repo": "platform-foundation"},
-    {"image": "platform-trino", "tag": "latest", "repo": "platform-foundation"},
-    {"image": "platform-airflow", "tag": "latest", "repo": "platform-foundation"},
-    {"image": "platform-python-base", "tag": "latest", "repo": "platform-foundation"},
-    {"image": "platform-test-base", "tag": "latest", "repo": "platform-foundation"},
-    {"image": "platform-container-metrics", "tag": "latest", "repo": "platform-foundation"},
-    {"image": "platform-ingestion-runner", "tag": "latest", "repo": "platform-foundation"},
-    {"image": "platform-keycloak-identity-provisioner", "tag": "latest", "repo": "platform-foundation"},
-    {"image": "platform-backstage", "tag": "0.1.22", "repo": "engineer-experience-platform"},
-    {"image": "metadata-catalog-seam", "tag": "0.1.2", "repo": "engineer-experience-platform"},
-    {"image": "our-vantage", "tag": "0.1.8", "repo": "vantage"},
-    {"image": "our-vantage-bff", "tag": "0.1.1", "repo": "vantage"},
-    {"image": "our-vantage-catalog", "tag": "0.1.1", "repo": "vantage"},
-    {"image": "dq-made-easy-api", "tag": "latest", "repo": "dq-made-easy"},
-    {"image": "dq-made-easy-base", "tag": "latest", "repo": "dq-made-easy"},
-    {"image": "dq-made-easy-db", "tag": "latest", "repo": "dq-made-easy"},
-    {"image": "dq-made-easy-db-seed", "tag": "latest", "repo": "dq-made-easy"},
-    {"image": "dq-made-easy-seed", "tag": "latest", "repo": "dq-made-easy"},
-    {"image": "dq-made-easy-engine", "tag": "latest", "repo": "dq-made-easy"},
-    {"image": "dq-made-easy-profiling", "tag": "latest", "repo": "dq-made-easy"},
-    {"image": "dq-made-easy-test", "tag": "latest", "repo": "dq-made-easy"},
-    {"image": "dq-made-easy-kafka-consumer", "tag": "latest", "repo": "dq-made-easy"},
-    {"image": "dq-made-easy-edge", "tag": "latest", "repo": "dq-made-easy"},
-    {"image": "dq-made-easy-keycloak-seed-artifacts", "tag": "latest", "repo": "dq-made-easy"},
-    {"image": "dq-made-easy-python-base", "tag": "latest", "repo": "dq-made-easy"},
-    {"image": "dq-made-easy-ui", "tag": "latest", "repo": "dq-made-easy-ui"},
-    {"image": "maas-api", "tag": "1.0.62", "repo": "metadata-as-a-service"},
-    {"image": "maas-bff", "tag": "1.0.48", "repo": "metadata-as-a-service"},
-    {"image": "maas-central-repo", "tag": "1.0.54", "repo": "metadata-as-a-service"},
-    {"image": "maas-control-plane", "tag": "1.0.46", "repo": "metadata-as-a-service"},
-    {"image": "maas-coordinator", "tag": "1.0.46", "repo": "metadata-as-a-service"},
-    {"image": "maas-orchestrator", "tag": "1.0.46", "repo": "metadata-as-a-service"},
-    {"image": "maas-scenario-catalog", "tag": "1.0.46", "repo": "metadata-as-a-service"},
-    {"image": "maas-web", "tag": "1.0.56", "repo": "metadata-as-a-service"},
-    {"image": "maas-db", "tag": "0.1.1", "repo": "metadata-as-a-service"},
-    {"image": "platform-wekan", "tag": "v13.13", "repo": "docker-wekan"},
-    {"image": "platform-ferretdb", "tag": "v1.104.0", "repo": "docker-wekan"}
+    {
+      "image": "platform-kong",
+      "tag": "latest",
+      "repo": "platform-foundation"
+    },
+    {
+      "image": "platform-keycloak",
+      "tag": "latest",
+      "repo": "platform-foundation"
+    },
+    {
+      "image": "platform-kafka",
+      "tag": "latest",
+      "repo": "platform-foundation"
+    },
+    {
+      "image": "platform-trino",
+      "tag": "latest",
+      "repo": "platform-foundation"
+    },
+    {
+      "image": "platform-airflow",
+      "tag": "latest",
+      "repo": "platform-foundation"
+    },
+    {
+      "image": "platform-python-base",
+      "tag": "latest",
+      "repo": "platform-foundation"
+    },
+    {
+      "image": "platform-test-base",
+      "tag": "latest",
+      "repo": "platform-foundation"
+    },
+    {
+      "image": "platform-container-metrics",
+      "tag": "latest",
+      "repo": "platform-foundation"
+    },
+    {
+      "image": "platform-ingestion-runner",
+      "tag": "latest",
+      "repo": "platform-foundation"
+    },
+    {
+      "image": "platform-keycloak-identity-provisioner",
+      "tag": "latest",
+      "repo": "platform-foundation"
+    },
+    {
+      "image": "platform-backstage",
+      "tag": "0.1.22",
+      "repo": "engineer-experience-platform"
+    },
+    {
+      "image": "metadata-catalog-seam",
+      "tag": "0.1.2",
+      "repo": "engineer-experience-platform"
+    },
+    {
+      "image": "our-vantage",
+      "tag": "0.1.8",
+      "repo": "vantage"
+    },
+    {
+      "image": "our-vantage-bff",
+      "tag": "0.1.1",
+      "repo": "vantage"
+    },
+    {
+      "image": "our-vantage-catalog",
+      "tag": "0.1.1",
+      "repo": "vantage"
+    },
+    {
+      "image": "dq-made-easy-api",
+      "tag": "latest",
+      "repo": "dq-made-easy"
+    },
+    {
+      "image": "dq-made-easy-base",
+      "tag": "latest",
+      "repo": "dq-made-easy"
+    },
+    {
+      "image": "dq-made-easy-db",
+      "tag": "latest",
+      "repo": "dq-made-easy"
+    },
+    {
+      "image": "dq-made-easy-db-seed",
+      "tag": "latest",
+      "repo": "dq-made-easy"
+    },
+    {
+      "image": "dq-made-easy-seed",
+      "tag": "latest",
+      "repo": "dq-made-easy"
+    },
+    {
+      "image": "dq-made-easy-engine",
+      "tag": "latest",
+      "repo": "dq-made-easy"
+    },
+    {
+      "image": "dq-made-easy-profiling",
+      "tag": "latest",
+      "repo": "dq-made-easy"
+    },
+    {
+      "image": "dq-made-easy-test",
+      "tag": "latest",
+      "repo": "dq-made-easy"
+    },
+    {
+      "image": "dq-made-easy-kafka-consumer",
+      "tag": "latest",
+      "repo": "dq-made-easy"
+    },
+    {
+      "image": "dq-made-easy-edge",
+      "tag": "latest",
+      "repo": "dq-made-easy"
+    },
+    {
+      "image": "dq-made-easy-keycloak-seed-artifacts",
+      "tag": "latest",
+      "repo": "dq-made-easy"
+    },
+    {
+      "image": "dq-made-easy-python-base",
+      "tag": "latest",
+      "repo": "dq-made-easy"
+    },
+    {
+      "image": "dq-made-easy-ui",
+      "tag": "latest",
+      "repo": "dq-made-easy-ui"
+    },
+    {
+      "image": "maas-api",
+      "tag": "1.0.63",
+      "repo": "metadata-as-a-service"
+    },
+    {
+      "image": "maas-bff",
+      "tag": "1.0.49",
+      "repo": "metadata-as-a-service"
+    },
+    {
+      "image": "maas-central-repo",
+      "tag": "1.0.55",
+      "repo": "metadata-as-a-service"
+    },
+    {
+      "image": "maas-control-plane",
+      "tag": "1.0.47",
+      "repo": "metadata-as-a-service"
+    },
+    {
+      "image": "maas-coordinator",
+      "tag": "1.0.47",
+      "repo": "metadata-as-a-service"
+    },
+    {
+      "image": "maas-orchestrator",
+      "tag": "1.0.47",
+      "repo": "metadata-as-a-service"
+    },
+    {
+      "image": "maas-scenario-catalog",
+      "tag": "1.0.47",
+      "repo": "metadata-as-a-service"
+    },
+    {
+      "image": "maas-web",
+      "tag": "1.0.58",
+      "repo": "metadata-as-a-service"
+    },
+    {
+      "image": "maas-db",
+      "tag": "0.1.1",
+      "repo": "metadata-as-a-service"
+    },
+    {
+      "image": "platform-wekan",
+      "tag": "v13.13",
+      "repo": "docker-wekan"
+    },
+    {
+      "image": "platform-ferretdb",
+      "tag": "v1.104.0",
+      "repo": "docker-wekan"
+    }
   ]
 }
